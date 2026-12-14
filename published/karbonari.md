@@ -16,27 +16,25 @@ last_updated: "2026-05-14"
 review_state: "draft"
 ---
 ## Shrnutí
-Narativ o karbonářích tvrdí, že tato původně italská tajná společnost z 19. století nezanikla, ale transformovala se do globální sítě usilující o nastolení nového světového řádu (NWO). Podle této teorie jsou karbonáři úzce propojeni se svobodnými zednáři a prostřednictvím dokumentu známého jako *Alta Vendita* (Vysoká prodejna) údajně naplánovali dlouhodobou infiltraci a následnou destrukci katolické církve i tradičních monarchií.
+Karbonáři (Carbonari) byli členové tajného revolučního hnutí, které působilo především v Itálii na počátku 19. století. Usilovali o politické reformy, omezení absolutistické moci a prosazování liberálních a národních myšlenek. Jejich činnost později přispěla k procesu sjednocení Itálie.
 
-Tvrzení vychází z logiky „stínového spiknutí“, kde jsou historické revoluční události interpretovány jako součást jednotného, staletí trvajícího plánu. Narativ působí přesvědčivě především na zastánce náboženského tradicionalismu a kritiky modernismu, protože nabízí jednoduché vysvětlení pro sekularizaci společnosti a změny v církevní doktríně jako výsledek cíleného podvratného působení tajných sil.
+Kolem karbonářů postupně vznikla konspirační tvrzení, podle nichž hnutí nikdy skutečně nezaniklo, ale proměnilo se v tajnou mezinárodní síť. Jejím údajným cílem má být ovládnutí katolické církve, oslabení tradičních monarchií a vytvoření nového světového řádu. Karbonáři bývají v těchto výkladech spojováni se svobodnými zednáři a dalšími tajnými společnostmi.
+
+Významnou roli v příběhu hraje dokument označovaný jako Permanentní instrukce Alta Vendita. Ten údajně obsahuje dlouhodobý plán na proniknutí do katolické církve a postupné prosazování liberálních myšlenek prostřednictvím jejích vlastních představitelů. Dokument byl zveřejněn v 19. století, jeho původ a autenticita však zůstávají předmětem sporů. Neexistují doložené důkazy, že by karbonáři prostřednictvím tohoto dokumentu řídili současné dění v katolické církvi nebo světovou politiku.
 
 ## Ověření
-Historická existence karbonářů (*carbonari*) je nezpochybnitelným faktem. Šlo o decentralizovanou síť tajných buněk, která v první polovině 19. století usilovala o sjednocení Itálie, zavedení ústavy a omezení moci církve a absolutistických panovníků [1]. Jejich činnost byla primárně politická a lokálně zaměřená na italské a francouzské území.
+Historická existence karbonářů je doložená. Hnutí vzniklo na počátku 19. století a působilo zejména na Apeninském poloostrově. Jeho členové vystupovali proti absolutistickým režimům a podporovali ústavní vládu. Podíleli se například na revoluci v Neapoli v roce 1820. Karbonáři však neměli jednotný politický program a jejich význam začal po roce 1831 postupně slábnout.
 
-Konspirační rozměr narativu se opírá o dokument *Permanentní instrukce Alta Vendita*. Tento text údajně popisuje plán na infiltraci církve takovým způsobem, aby sami kněží a biskupové nevědomky šířili liberální a zednářské myšlenky [2]. Historici a odborníci na tajné společnosti však upozorňují, že autenticita tohoto dokumentu nebyla nikdy nezávisle potvrzena. Většina badatelů jej považuje za podvrh nebo za propagandistický nástroj vytvořený v rámci tehdejšího boje mezi katolickou církví a liberálními hnutími [3].
+Dokument Permanentní instrukce Alta Vendita byl zveřejněn francouzským historikem Jacquesem Crétineau-Jolym v roce 1859. Text byl připisován vedení karbonářského hnutí a popisoval údajnou strategii postupného ovládnutí katolické církve zevnitř. Jeho původní rukopisy však nebyly nezávisle prozkoumány. Nelze proto s jistotou určit jejich autorství ani potvrdit, že dokument představoval skutečný plán karbonářů.
 
-Tvrzení o současném vlivu karbonářů na „nový světový řád“ je zavádějící, neboť hnutí jako relevantní politická síla zaniklo po sjednocení Itálie v roce 1861. Moderní konspirační teorie pouze recyklují staré protizednářské pamflety a aplikují je na současné události, jako byl Druhý vatikánský koncil, který interpretují jako naplnění plánu *Alta Vendita* [2]. Neexistují žádné důkazy o tom, že by karbonáři dnes existovali jako organizovaná skupina s globálním vlivem.
+Pozdější interpretace spojují obsah dokumentu s proměnami katolické církve, zejména s Druhým vatikánským koncilem v letech 1962 až 1965. Tyto souvislosti však nejsou doloženy historickými důkazy. Samotná existence textu z 19. století nedokazuje, že jeho údajné cíle byly skutečně uskutečněny nebo že za pozdějšími církevními reformami stáli karbonáři či svobodní zednáři.
+
+Tvrzení o pokračující existenci karbonářů jako globální organizace usilující o nastolení nového světového řádu rovněž nemá věrohodné důkazní podklady. Historické působení tajného revolučního hnutí je tak spojováno s nepodloženými tvrzeními o současném řízení politických a náboženských institucí.
 
 ## Šíření v ČR/SR
-- EUportál — článek — prezentuje dokument Alta Vendita jako autentický důkaz zednářského spiknutí proti církvi — [euportal.cz](https://www.euportal.cz/Articles/10494-toto-je-tajny-plan-svobodnych-zednaru-na-zniceni-katolicke-cirkve-ctete.aspx)
-- Lumen de Lumine — článek — podrobný rozbor „Permanentní instrukce“ jako historického faktu o podvracení církve — [lumendelumine.cz](https://www.lumendelumine.cz/index.php?page=pemanentni-instrukce-alta-vendita)
+- Encyklopedie Karbonáři https://encyklopedie.soc.cas.cz/w/Karbon%C3%A1%C5%99i
+
 
 ## Zdroje
 - [1] Britannica: Carbonari - https://www.britannica.com/topic/Carbonari
-- [2] Catholic World Report: The Alarming Truth about the Alta Vendita - https://www.catholicworldreport.com/2020/01/22/the-alarming-truth-about-the-alta-vendita/
-- [3] Encyclopedia of Freemasonry: Carbonari - https://www.masonic-lodge-of-education.com/carbonari.html
-
-## Domácí zdroje
-Server [EUportál](/euportal):  [Toto je tajný plán svobodných zednářů na zničení Katolické církve. Čtěte](https://www.euportal.cz/Articles/10494-toto-je-tajny-plan-svobodnych-zednaru-na-zniceni-katolicke-cirkve-ctete.aspx)
-
-Server [Lumen de Lumine](/lumen-de-lumine): [Svobodné zednářství a podvracení katolické Církve](https://www.lumendelumine.cz/index.php?page=pemanentni-instrukce-alta-vendita)
+- [2] The Carbonari: Their Origins, Initiation Rites, and Aims https://www.jstor.org/stable/1844987
