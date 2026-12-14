@@ -18,23 +18,21 @@ last_updated: "2026-05-15"
 review_state: "draft"
 ---
 ## Shrnutí
-Narativ tvrdí, že Velký požár Londýna v září 1666 nebyl nešťastnou náhodou, ale úmyslným teroristickým činem naplánovaným katolickými agenty, zejména jezuity a agenty Francie či Vatikánu. Podle této teorie měl oheň sloužit jako nástroj k destabilizaci protestantské Anglie, vyhlazení jejích obyvatel a následnému nastolení katolické nadvlády.
+Velký požár Londýna vypukl 2. září 1666 v pekárně Thomase Farrinera v ulici Pudding Lane. Během několika dní zničil rozsáhlou část města a připravil tisíce obyvatel o domov. Krátce po vypuknutí požáru se začaly šířit zvěsti, že oheň nebyl náhodný, ale úmyslně jej založili katolíci, jezuité nebo agenti Francie. Údajně měli za cíl oslabit protestantskou Anglii a připravit půdu pro převzetí moci katolickou církví.
 
-Tvrzení vychází z hluboce zakořeněného protikatolického sentimentu v tehdejší Anglii, který byl živen dřívějšími událostmi, jako bylo Spiknutí střelného prachu z roku 1605. V krizové situaci, kdy město čelilo totální zkáze, narativ nabízel snadno identifikovatelného vnějšího i vnitřního nepřítele, čímž kanalizoval hněv a strach obyvatelstva směrem k náboženské menšině.
+Podezření vůči katolíkům vycházelo z dlouhodobého náboženského a politického napětí v Anglii. Nedůvěru posilovaly vzpomínky na Spiknutí střelného prachu z roku 1605 i tehdejší válečné konflikty. Rozsah katastrofy vyvolal mezi obyvateli strach a potřebu najít viníka. Katolíci a cizinci se proto stali terčem obvinění, přestože neexistovaly věrohodné důkazy o jejich zapojení do požáru.
+
 
 ## Ověření
-Historický výzkum a dobová vyšetřování prokázaly, že Velký požár Londýna byl nehodou. Oheň vypukl v noci na 2. září 1666 v pekárně Thomase Farrinera v Pudding Lane, pravděpodobně kvůli nedostatečně uhašené peci [1]. Extrémní sucho, silný vítr a hustá dřevěná zástavba pak umožnily nekontrolované šíření plamenů.
+Historický výzkum a dobová vyšetřování prokázaly, že Velký požár Londýna byl nehodou. Oheň vypukl v noci na 2. září 1666 v pekárně Thomase Farrinera v Pudding Lane, pravděpodobně kvůli nedostatečně uhašené peci. Extrémní sucho, silný vítr a hustá dřevěná zástavba pak umožnily nekontrolované šíření plamenů.
 
-Tvrzení o katolickém spiknutí je prokazatelně nepravdivé. Hlavním „důkazem“ dobové teorie bylo přiznání francouzského hodináře Roberta Huberta, který tvrdil, že oheň založil jako agent papeže. Později se však ukázalo, že Hubert byl duševně nemocný a v době vypuknutí požáru se prokazatelně nenacházel v Londýně (dorazil až dva dny po jeho začátku) [2]. Přesto byl v atmosféře hysterie v říjnu 1666 popraven.
+Významnou roli při šíření obvinění sehrál francouzský hodinář Robert Hubert, který se přiznal k úmyslnému založení požáru. Tvrdil, že do pekárny vhodil zápalné zařízení. Jeho výpověď však obsahovala zásadní rozpory. Pekárna neměla okno, kterým měl zařízení vhodit, a pozdější svědectví kapitána lodi potvrdilo, že Hubert přicestoval do Anglie až dva dny po vypuknutí požáru. Přesto byl v říjnu 1666 popraven. Britská knihovna jeho případ popisuje jako nespravedlivé odsouzení člověka, který požár nezaložil.
 
-Reálným základem, který narativ překroutil, bylo existující náboženské a politické napětí. Anglie byla ve válce s katolickou Francií, což vedlo k podezřívavosti vůči všem cizincům. Teorie byla natolik silná, že byla v roce 1681 oficiálně vytesána do nápisu na Památníku Velkého požáru Londýna (The Monument), kde se uvádělo, že požár byl způsoben „papežským šílenstvím“. Tento nápis byl odstraněn až v roce 1830 [3].
+Obviňování katolíků pokračovalo i po skončení požáru. V roce 1681 byl na londýnský památník The Monument doplněn nápis připisující katastrofu katolickému fanatismu. Odstraněn byl až v roce 1830. Případ ukazuje, jak se v prostředí náboženského napětí mohlo nepodložené obvinění proměnit ve veřejně přijímané vysvětlení historické události.
 
 ## Šíření v ČR/SR
-- Dotyk.cz — článek — text rozebírá historické konspirační teorie a uvádí obviňování katolíků z požáru Londýna jako příklad hledání obětního beránka — [dotyk.cz](https://www.dotyk.cz/magazin/velky-pozar-londyna-konspirace-30000902.html)
-- Prima ZOOM — článek — popisuje průběh požáru a zmiňuje dobovou hysterii namířenou proti katolíkům a cizincům — [zoom.iprima.cz](https://zoom.iprima.cz/historie/velky-pozar-londyna)
-
+- Před 356 lety stál největší požár v historii Londýna život stovek lidí. Kdo ohnivou zkázu způsobil? https://zoom.iprima.cz/velky-pozar-londyna/pred-355-lety-stal-nejvetsi-pozar-v-historii-londyna-zivot-stovek-lidi-kdo-ohnivou-zkazu-zpusobil
 ## Zdroje
-- [1] Museum of London: The Great Fire of London — https://www.museumoflondon.org.uk/discover/great-fire-london-1666
+- [1] Robert Hubert and The Great Fire of London https://www.bl.uk/stories/blogs/posts/robert-hubert-and-the-great-fire-of-london
 - [2] Smithsonian Magazine: The Great Fire of London Was Blamed on Religious Terrorism — https://www.smithsonianmag.com/history/great-fire-london-was-blamed-religious-terrorism-180960332/
-- [3] Jesuits in Britain: Setting the world on fire: anti-Catholicism and the Great Fire of London — https://www.jesuit.org.uk/setting-world-fire-anti-catholicism-and-great-fire-london
-- [4] BBC History: London's Burning: The Great Fire — https://www.bbc.co.uk/history/british/civil_war_revolution/great_fire_01.shtml
+- [3] Setting the world on fire? Anti-Catholicism and the Great Fire of London https://www.thinkingfaith.org/articles/setting-world-fire-anti-catholicism-and-great-fire-london
