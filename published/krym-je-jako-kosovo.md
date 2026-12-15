@@ -16,9 +16,9 @@ last_updated: "2026-04-09"
 review_state: "draft"
 ---
 ## Shrnutí
-Narativ tvrdí, že ruská anexe ukrajinského poloostrova Krym v roce 2014 je přímou analogií k vyhlášení nezávislosti Kosova na Srbsku v roce 2008. Podle tohoto tvrzení představuje „kosovský precedent“ legitimní právní základ pro odtržení Krymu od Ukrajiny na základě práva na sebeurčení, a pokud Západ uznal Kosovo, musí uznat i ruskou kontrolu nad Krymem.
+Ruská anexe Krymu v roce 2014 bývá přirovnávána k vyhlášení nezávislosti Kosova na Srbsku v roce 2008. Podle tohoto výkladu mají obyvatelé Krymu stejné právo na sebeurčení jako obyvatelé Kosova. Pokud západní státy uznaly nezávislost Kosova, měly by proto uznat také připojení Krymu k Rusku. Odmítání ruské anexe je prezentováno jako důkaz dvojího metru Západu.
 
-Tvrzení vychází z logiky tzv. whataboutismu a cílí na vnímané pokrytectví západních států. Působí přesvědčivě díky zjednodušení složitých mezinárodněprávních procesů na zdánlivě identické situace, čímž se snaží neutralizovat obvinění z porušení mezinárodního práva Ruskou federací a prezentovat anexi jako demokratický proces srovnatelný s kroky podporovanými NATO a EU.
+Argumentace se opírá o rozhodnutí Mezinárodního soudního dvora z roku 2010, podle kterého vyhlášení nezávislosti Kosova neporušilo mezinárodní právo. Přehlíží však zásadní rozdíly mezi oběma událostmi, zejména předchozí ozbrojený konflikt a dlouhodobou mezinárodní správu Kosova. Krym byl naopak obsazen ruskými jednotkami a krátce poté připojen k Rusku.
 
 ## Ověření
 Mezinárodní právní experti a instituce (OSN, EU, Rada Evropy) upozorňují na zásadní rozdíly mezi situací v Kosovu a na Krymu, které činí tuto analogii nepravdivou a zavádějící [1], [2].
@@ -32,17 +32,15 @@ Reálným základem narativu je pouze fakt, že v obou případech došlo k odtr
 
 ## Šíření v ČR/SR
 - Parlamentní listy — článek/rozhovor — opakované publikování názorů politiků a komentátorů, kteří srovnávají Kosovo a Krym jako důkaz západního pokrytectví — https://www.parlamentnilisty.cz/arena/monitor/Krym-je-jako-Kosovo-Putin-vytahl-na-Zapad-jeho-vlastni-zbran-311822
-- Aeronet — článek — interpretace událostí na Ukrajině skrze optiku „kosovského precedentu“ jako nástroje k rozbití států.
-- Sputnik Česká republika — článek — pravidelné citování ruských představitelů používajících tuto analogii k obhajobě legitimity referenda na Krymu.
-- Hlavné správy — článek — slovenské médium přebírající ruskou argumentaci o právu na sebeurčení krymského lidu s odkazem na Kosovo.
+-Demagog.cz Výrok https://demagog.cz/vyrok/10416
+
 
 ## Debunking v ČR/SR
 - Manipulátoři.cz — analýza — bombardování Jugoslávie a ruská agrese, srovnání — [manipulatori.cz](https://manipulatori.cz/bombardovani-jugoslavie-a-ruska-agrese/)
 - Manipulátoři.cz — fact-check — jak to skutečně bylo s referendem na Krymu — [manipulatori.cz](https://manipulatori.cz/jak-to-skutecne-bylo-s-referendem-na-krymu-rajchl-lze/)
 
 ## Zdroje
-- [1] EUvsDisinfo: Narrative: Crimea's separation from Ukraine is consistent with the Kosovo precedent — https://euvsdisinfo.eu/report/crimeas-separation-from-ukraine-is-consistent-with-the-kosovo-precedent
+- [1] https://euvsdisinfo.eu/report/the-west-showed-double-standards-with-its-treatment-of-kosovo-and-crimea/
 - [2] Demagog.cz: Miloš Zeman a srovnání Krymu s Kosovem — https://demagog.cz/vyrok/10103
-- [3] BBC: Why the Kosovo "precedent" does not apply to Crimea — https://www.bbc.com/news/world-europe-26611391
-- [4] Brookings Institution: Crimea and the Kosovo Analogy — https://www.brookings.edu/articles/crimea-and-the-kosovo-analogy/
-- [5] Mezinárodní soudní dvůr (ICJ): Accordance with International Law of the Unilateral Declaration of Independence in Respect of Kosovo — https://www.icj-cij.org/case/141
+- [3] https://www.opendemocracy.net/en/crimea-justified-kosovo-ruling-icj-2008-russia-putin/
+- [4] Mezinárodní soudní dvůr (ICJ): Accordance with International Law of the Unilateral Declaration of Independence in Respect of Kosovo — https://www.icj-cij.org/case/141
