@@ -17,8 +17,8 @@ last_updated: "2026-05-15"
 review_state: "draft"
 ---
 ## Shrnutí
-Tento narativ tvrdí, že pandemie onemocnění COVID-19 nebyla přirozeným jevem, ale záměrně vyvolanou krizí. Podle této teorie byl virus vytvořen v laboratořích pod dohledem globálních elit, jako je Nadace Billa a Melindy Gatesových, s cílem redukovat populaci, zavést totální kontrolu prostřednictvím mikročipů ve vakcínách a nastolit jednotnou světovou vládu (Nový světový řád).
-
+Pandemie onemocnění COVID-19 začala na konci roku 2019 a během následujících let zasáhla celý svět. Vedle zdravotních a ekonomických dopadů vyvolala také řadu konspiračních tvrzení o svém původu a účelu. Podle nich nebylo šíření koronaviru SARS-CoV-2 přirozenou událostí, ale součástí předem připraveného plánu vlivných osobností a mezinárodních organizací.
+Za údajné organizátory pandemie bývají označováni Bill Gates, jeho nadace, Světové ekonomické fórum nebo další představitelé globálních elit. Jejich cílem mělo být snížení světové populace, zavedení povinného očkování, sledování obyvatel prostřednictvím mikročipů ve vakcínách a postupné nastolení nové světové vlády. Jako údajný důkaz plánování pandemie bývá uváděno také cvičení Event 201, které se uskutečnilo několik měsíců před rozšířením onemocnění COVID-19.
 Teorie vychází z dlouhodobého rámce nedůvěry v mezinárodní instituce a globalizaci. Působí přesvědčivě díky tomu, že nabízí srozumitelného viníka pro komplexní globální krizi a využívá strach z omezení osobních svobod během lockdownů, čímž dává chaosu zdánlivý řád a účel.
 
 ## Ověření
@@ -29,7 +29,8 @@ Teorie o implementaci mikročipů prostřednictvím vakcín je technicky neprove
 ## Šíření v ČR/SR
 - CZ 24 News — článek — interpretace pandemie jako spiknutí proti lidstvu s cílem nastolit totalitní kontrolu — https://cz24.news/koronavirus-spiknuti-proti-lidstvu-info/
 - Aeronet.news — článek — tvrzení o plánovaném charakteru pandemie a spojitosti s agendou globálních elit — https://aeronet.news/video-bill-gates-v-roce-2015-predpovedel-pandemii-koronaviru/
-- Badatel.net — článek — šíření narativu o umělém původu viru a vakcinačním čipování — https://www.badatel.net/koronavirus-je-podvod-na-ludstvo/
+- mRna Vakcína proti covidu 19 https://demagog.cz/diskuze/mrna-vakcina-proti-covidu-19
+
 
 ## Debunking v ČR/SR
 - Manipulátoři.cz — analýza — rozbor dokumentu Stop World Control o plánované pandemii — [manipulatori.cz](https://manipulatori.cz/analyza-dokumentu-stop-world-control-aneb-48-stran-udajnych-dukazu-ze-pandemie-byla-planovana-dopredu/)
@@ -37,9 +38,5 @@ Teorie o implementaci mikročipů prostřednictvím vakcín je technicky neprove
 
 ## Zdroje
 - [1] Nature Medicine — https://www.nature.com/articles/s41591-020-0820-9
-- [2] Reuters Fact Check — https://www.reuters.com/article/idUSKBN22J2UM/
-- [3] BBC Reality Check — https://www.bbc.com/news/52847648
-- [4] Snopes — https://www.snopes.com/fact-check/bill-gates-id2020/
-
-## Domácí zdroje
-Server [CZ 24 News](/cz-24-news): [Koronavirus – Spiknutí proti lidstvu   – INFO!!!](https://cz24.news/koronavirus-spiknuti-proti-lidstvu-info/)
+- [2] BBC Reality Check — https://www.bbc.com/news/52847648
+- [3] Snopes — https://www.snopes.com/fact-check/bill-gates-id2020/
