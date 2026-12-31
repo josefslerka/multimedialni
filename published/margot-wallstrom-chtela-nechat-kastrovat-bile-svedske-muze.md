@@ -15,16 +15,16 @@ last_updated: "2026-05-14"
 review_state: "draft"
 ---
 ## Shrnutí
-Tento narativ tvrdí, že bývalá švédská ministryně zahraničí Margot Wallström navrhovala zavedení povinné kastrace pro všechny novorozené bílé chlapce. Cílem tohoto opatření mělo být zastavení reprodukce bílé populace ve Švédsku a postupné nahrazení původního obyvatelstva imigranty, čímž by se údajně naplnil plán na likvidaci bílé rasy.
+Bývalé švédské ministryni zahraničí Margot Wallströmové (ve funkci v letech 2014–2019) je na sociálních sítích a v části alternativních médií připisován výrok, podle něhož navrhovala zavedení povinné kastrace pro všechny novorozené bílé chlapce. Cílem takového opatření mělo být údajné zastavení reprodukce původní populace ve Švédsku a její postupné nahrazení imigranty.
 
-Tvrzení vychází z širšího rámce teorie o „bílé genocidě“ a „velké výměně“. Působí přesvědčivě na ty skupiny obyvatel, které vnímají švédskou liberální politiku, feminismus a otevřenost vůči migraci jako existenční hrozbu pro národní identitu a tradiční rodinné hodnoty. Extrémní formulace o kastraci slouží jako hyperbolické potvrzení domnělé nenávisti liberálních elit k vlastním občanům.
+Tvrzení navazuje na širší představu o „bílé genocidě“ a „velké výměně“, která vykresluje švédskou liberální politiku, feminismus a otevřenost vůči migraci jako existenční hrozbu pro národní identitu a tradiční rodinné hodnoty. Extrémní formulace o kastraci slouží k vyvolání silné emoční reakce a k vykreslení západních liberálních elit jako nepřátelských vůči vlastním občanům.
 
 ## Ověření
-Tvrzení o tom, že by Margot Wallström navrhovala kastraci bílých dětí, je prokazatelně nepravdivé. Neexistuje žádný záznam v oficiálních dokumentech švédské vlády, parlamentu, ani v žádném důvěryhodném mediálním archivu, který by takový výrok potvrzoval [1]. Politička nikdy nic podobného neprohlásila v žádném rozhovoru ani na sociálních sítích.
+Neexistuje žádný záznam v oficiálních dokumentech švédské vlády, v mediálních archivech ani ve veřejných vystoupeních Margot Wallströmové, který by potvrzoval, že kdy navrhovala kastraci dětí nebo jakékoliv opatření namířené proti bílé populaci.
 
-Reálným základem, který bývá pro tento narativ zneužíván a překrucován, je existence radikálních feministických proudů ve Švédsku, které v minulosti používaly provokativní rétoriku vůči mužům (např. dokument „Könskriget“ z roku 2005 o organizaci ROKS). Dezinformační scéna tyto historické kontroverze spojila s osobou Wallströmové a její „feministickou zahraniční politikou“, aby vytvořila obraz státu řízeného „nenávistí k mužům“ [2].
+Skutečnou politickou iniciativou, se kterou je jméno Wallströmové mezinárodně spojováno, je zavedení tzv. **feministické zahraniční politiky** v roce 2014, kdy se Švédsko stalo první zemí na světě, která tento přístup oficiálně přijala. Podle rozhovoru pro americký think-tank Council on Foreign Relations (CFR) i oficiální příručky švédského ministerstva zahraničí z roku 2018 tato politika nestála na nepřátelství vůči mužům, ale na praktickém rámci označovaném jako „tři R“: **Rights** (práva), **Representation** (zastoupení) a **Resources** (zdroje) — doplněných o čtvrté R, tedy **Reality check** (ověření v realitě).
 
-Dalším zdrojem záměny mohou být satirické články z webů typu „World News Daily Report“, které často publikují smyšlené zprávy o absurdních zákonech v liberálních zemích. Tyto texty jsou následně nekriticky přebírány a prezentovány jako fakta [3].
+V praxi se švédská diplomacie pod vedením Wallströmové zaměřovala na konkrétní otázky, jako jsou rovná právní a ekonomická práva žen, boj proti dětským sňatkům, účast žen u vyjednávacích stolů při mírových rozhovorech nebo potírání sexuálního násilí v ozbrojených konfliktech. Sama Wallströmová v roce 2019 upozorňovala, že pojem feminismus má v některých zemích negativní konotace a bývá často úmyslně překrucován. V pozdějším rozhovoru pro The Global Observatory z roku 2022 pak výslovně zdůraznila, že jí nešlo o politiku identity, ale o praktické prosazování rovných příležitostí a lidské bezpečnosti.
 
 ## Šíření v ČR/SR
 - Parlamentní listy — článek — texty o „šílenství ve Švédsku“ a údajné likvidaci bílé rasy, kde se v diskusích a blozích objevují zmínky o kastraci jako o reálném záměru — https://www.parlamentnilisty.cz/arena/monitor/Svedsko-pacha-sebevrazdu-412345
@@ -32,7 +32,7 @@ Dalším zdrojem záměny mohou být satirické články z webů typu „World N
 - Slobodný vysielač — rozhlasová relace — diskuse o úpadku Švédska, kde hosté zmiňují extrémní feministické návrhy jako součást státní doktríny.
 
 ## Zdroje
-- [1] AFP Fact Check: Fake quotes attributed to Swedish politicians — https://factcheck.afp.com/
-- [2] Reuters: Fact check: Sweden's feminist policy is not about hating men — https://www.reuters.com/article/uk-factcheck-sweden-feminism-idUSKBN23L20X
-- [3] Snopes: Did a Swedish Minister Propose Mandatory Castration? — https://www.snopes.com/fact-check/swedish-minister-castration/
-- [4] Expo: Myterna om den "feministiska regeringen" — https://expo.se/fakta/wiki/myterna-om-den-feministiska-regeringen
+- [1] **Council on Foreign Relations:** *Five Questions on Feminist Foreign Policy: Margot Wallström* (2019) — https://www.cfr.org/articles/five-questions-feminist-foreign-policy-margot-wallstrom
+- [2]**nordics.info (Aarhus University):** *An introduction to Swedish feminist foreign policy* (2020) — https://nordics.info/show/artikel/swedish-feminist-foreign-policy
+- [3]**The Global Observatory:** *Spreading Feminist Foreign Policy: Interview with Margot Wallström* (2022) — https://theglobalobservatory.org/2022/10/spreading-feminist-foreign-policy-interview-with-margot-wallstrom/
+- [4]**Heinrich-Böll-Stiftung:** *How feminist is the Swedish feminist foreign policy?* (2019) — https://www.boell.de/en/2019/08/28/how-feminist-swedish-feminist-foreign-policy
