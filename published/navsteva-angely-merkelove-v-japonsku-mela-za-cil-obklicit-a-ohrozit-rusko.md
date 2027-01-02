@@ -16,14 +16,16 @@ last_updated: "2026-05-14"
 review_state: "draft"
 ---
 ## Shrnutí
-Tento narativ tvrdí, že diplomatická cesta německé kancléřky Angely Merkelové do Japonska v březnu 2015 nebyla standardní bilaterální návštěvou, ale strategickou operací zaměřenou na dokončení geopolitického obklíčení Ruska. Podle této teorie se Německo pokoušelo vmanévrovat Japonsko do pevnější protiruské aliance, aby vytvořilo tlak na Rusko z východu i západu zároveň.
+Diplomatická cesta německé kancléřky Angely Merkelové do Japonska v březnu 2015 bývá v části ruského informačního prostoru vykládána nikoliv jako standardní bilaterální návštěva, ale jako cílená operace zaměřená na geopolitické obklíčení Ruska. Podle této interpretace se Německo pokoušelo zatáhnout Japonsko do pevnější protiruské aliance, aby na Moskvu vytvořilo tlak ze západu i z východu současně.
 
-Tvrzení vychází z širšího rámce „obléhané pevnosti“, který je klíčovým prvkem ruské státní propagandy. Tento rámec interpretuje jakoukoli mezinárodní spolupráci, jíž se Rusko neúčastní, jako nepřátelský akt nebo spiknutí. Pro cílové publikum může být přesvědčivý díky zjednodušenému vidění světa jako šachovnice, kde mocnosti neustále usilují o totální eliminaci vlivu protivníka.
+Podobné výklady vycházejí z obrazu „obléhané pevnosti“, který patří ke stálicím ruské státní propagandy a jakoukoliv mezinárodní spolupráci bez účasti Ruska vykresluje jako nepřátelský akt či spiknutí. Na část publika působí přesvědčivě díky zjednodušenému vnímání mezinárodní politiky jako hry mocností usilujících o vzájemné oslabení a obklíčení.
 
 ## Ověření
-Reálným základem narativu je skutečná návštěva Angely Merkelové v Tokiu ve dnech 9. a 10. března 2015. Šlo o její první návštěvu Japonska po sedmi letech, jejímž hlavním cílem byla koordinace agendy pro nadcházející summit G7 v bavorském Elmau [1]. Mezi oficiální témata patřila hospodářská spolupráce, klimatická politika a situace na Ukrajině.
+Oficiální pracovní návštěva Angely Merkelové v Tokiu ve dnech 8. až 10. března 2015 se skutečně uskutečnila, její skutečný program však měl mnohem širší rámec než pouhou koordinaci postupu vůči Rusku. Hlavním důvodem cesty bylo německé předsednictví skupiny G7 v roce 2015 a příprava agendy pro nadcházející červnový summit na zámku Elmau v Bavorsku. Mezi ústřední témata jednání s japonským premiérem Šinzó Abem patřila hospodářská spolupráce, role žen ve společnosti, stárnutí populace, změna klimatu i příprava na pařížskou klimatickou konferenci OSN.
 
-Tvrzení o „obkličování“ je však zavádějící a vytržené z kontextu. Japonsko se k sankcím proti Rusku připojilo autonomně již v roce 2014 jako člen skupiny G7, nikoliv pod nátlakem Německa během této návštěvy [2]. Merkelová v Tokiu naopak zdůrazňovala potřebu diplomatického řešení konfliktu na Ukrajině a dodržování minských dohod. Narativ zcela ignoruje fakt, že Japonsko má s Ruskem dlouhodobé vlastní spory (zejména o Kurilské ostrovy), které definují jeho zahraniční politiku nezávisle na evropských aktivitách [3]. Podle analýz EUvsDisinfo je motiv „obkličování Ruska“ (okruzhenie) standardním dezinformačním tropem, který slouží k ospravedlnění ruské militarizace a agresivní zahraniční politiky jako údajně obranné reakce [4].
+Značnou mediální pozornost v Japonsku i v zahraničí vyvolal také projev Merkelové z 9. března 2015 pořádaný deníkem *Asahi Shimbun*, ve kterém vyzvala Japonsko, aby se otevřeně vyrovnalo se svou válečnou minulostí po vzoru Německa a usilovalo o smíření se sousedními zeměmi.
+
+Tvrzení o „obkličování Ruska“ je manipulativní interpretací. Motiv, že je Rusko údajně obklíčeno nepřátelskými silami, je Evropskou službou pro vnější činnost (EEAS) dlouhodobě označován za jeden ze standardních mýtů ruské propagandy, který neodpovídá ani geografické realitě, ani faktickým mezinárodním vztahům.
 
 ## Šíření v ČR/SR
 - Sputnik Česká republika — článek — interpretace návštěvy jako pokusu o vytvoření globální protiruské fronty a nátlaku na Japonsko — http://cz.sputniknews.com/svet/20150309/83942.html
@@ -33,7 +35,9 @@ Tvrzení o „obkličování“ je však zavádějící a vytržené z kontextu.
 - Manipulátoři.cz — fact-check — lži a manipulace šířené ruskou propagandou — [manipulatori.cz](https://manipulatori.cz/lzi-a-manipulace-sirene-ruskou-propagandou-a-jaka-je-realita/)
 
 ## Zdroje
-- [1] Reuters: Merkel tells Japan it has to resolve 'comfort women' issue with South Korea — https://www.reuters.com/article/idUSKBN0M60A4/
-- [2] BBC: Merkel in Japan: Germany's leader offers history lesson — https://www.bbc.com/news/world-asia-31793303
-- [3] Deutsche Welle: Merkel in Japan to discuss G7, Ukraine and trade — https://www.dw.com/en/merkel-in-japan-to-discuss-g7-ukraine-and-trade/a-18302300
-- [4] EUvsDisinfo: Encirclement — https://euvsdisinfo.eu/report/the-west-is-encircling-russia-with-a-ring-of-fire/
+- [1] **Bundesregierung (německá spolková vláda):** *Speech by Federal Chancellor Angela Merkel in Tokyo on 9 March 2015* (2015) — https://www.bundesregierung.de/breg-en/service/archive/archive/speech-by-federal-chancellor-angela-merkel-during-the-event-hosted-by-the-newspaper-asahi-shimbun-in-cooperation-with-the-japanese-german-center-berlin-in-tokyo-on-9-march-2015-601502
+- [2] **Ministry of Foreign Affairs of Japan (MOFA):** *Visit of H.E. Dr. Angela Merkel, Federal Chancellor of the Federal Republic of Germany, to Japan* (2015) — https://www.mofa.go.jp/erp/c_see/de/page4e_000201.html
+- [3] **OSW (Centre for Eastern Studies):** *Merkel strengthened China in Japan* (2015) — https://www.osw.waw.pl/en/publikacje/analyses/2015-03-18/merkel-strengthened-china-japan
+- [4] **The Guardian:** *'Do mention the war,' Merkel urges Japanese* (2015) — https://www.theguardian.com/world/2015/mar/09/merkel-urges-japanese-confront-wartime-conduct
+- [5] **Novinky.cz:** *Merkelová kritizovala Japonsko, nevypořádalo se s válečnou minulostí* (2015) — https://www.novinky.cz/clanek/zahranicni-svet-merkelova-kritizovala-japonsko-nevyporadalo-se-s-valecnou-minulosti-285364
+- [6] **European External Action Service (EEAS):** *Disinformation About Russia's invasion of Ukraine – Debunking Seven Myths spread by Russia* (2022) — https://www.eeas.europa.eu/delegations/china/disinformation-about-russias-invasion-ukraine-debunking-seven-myths-spread-russia_en?s=166
