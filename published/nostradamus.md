@@ -17,28 +17,24 @@ last_updated: "2026-05-15"
 review_state: "draft"
 ---
 ## Shrnutí
-Nostradamova proroctví představují soubor vágních a metaforických veršů, které jsou příznivci esoteriky a konspiračních teorií interpretovány jako přesné předpovědi klíčových historických událostí. Narativ tvrdí, že francouzský učenec v 16. století předpověděl události jako vzestup Adolfa Hitlera, teroristické útoky 11. září 2001 nebo požár katedrály Notre-Dame, a to prostřednictvím zašifrovaných kódů.
+Verše francouzského lékaře a astrologa ze 16. století Nostradama bývají v esoterickém a bulvárním prostředí dlouhodobě interpretovány jako přesné předpovědi zásadních dějinných událostí. Různé výklady mu připisují schopnost s pomocí šifer a symbolů předpovědět například vzestup Adolfa Hitlera, teroristické útoky z 11. září 2001 nebo požár katedrály Notre-Dame, případně jej každý rok spojují s novými globálními krizemi a válkami.
 
-Tento narativ čerpá svou přesvědčivost z psychologických mechanismů, jako je potvrzovací zkreslení a Barnumův efekt, kdy lidé v mnohoznačných textech zpětně nacházejí významy odpovídající již proběhlým událostem. V dobách globální nejistoty, válek nebo přírodních katastrof slouží tato proroctví jako nástroj pro hledání skrytého řádu v chaosu a potvrzení pocitu, že budoucnost je předem určena.
+Přitažlivost těchto proroctví stojí především na psychologických jevech, jako je potvrzovací zkreslení a tendence zpětně hledat smysl v mnohoznačných textech. V obdobích nejistoty, konfliktů či přírodních katastrof nabízí představa předem určené budoucnosti iluzi skrytého řádu v chaotickém dění.
 
 ## Ověření
-Vědecký a historický rozbor Nostradamových textů ukazuje, že jeho čtyřverší (centurie) jsou psána ve směsi středověké francouzštiny, latiny, řečtiny a provensálštiny, přičemž hojně využívají metafory, anagramy a mytologické narážky [3]. Tato záměrná vágnost umožňuje téměř nekonečné množství interpretací. Odborníci na lingvistiku a historii potvrzují, že Nostradamus ve svých textech nikdy neuvedl konkrétní data, jména moderních osobností ani specifické názvy událostí, které jsou mu připisovány [1].
+Historický a lingvistický rozbor Nostradamova díla (*Les Prophéties*, poprvé vydané v roce 1555) ukazuje, že jeho čtyřverší (centurie) jsou psána záměrně temným, poetickým a vágním jazykem plným metafor a historických narážek. Právě tato neurčitost umožňuje přizpůsobovat text téměř libovolné události – nikoliv však předem, ale až zpětně (tzv. postdikce), jakmile se něco stane. Nostradamus ve svých textech neuváděl přesná jména moderních osobností ani konkrétní události, které jsou mu dnes připisovány.
 
-Například často citované proroctví o Hitlerovi vychází ze záměny jména „Hister“, což byl v 16. století běžný latinský název pro dolní tok řeky Dunaj, nikoliv příjmení nacistického diktátora [3]. V případě útoků z 11. září 2001 se po internetu šířila čtyřverší, která byla buď zcela vymyšlená (vytvořená studentem v roce 1997 jako experiment), nebo šlo o kompilaci několika různých veršů vytržených z kontextu [1]. Podobně po požáru katedrály Notre-Dame v roce 2019 vznikla falešná interpretace spojující tuto událost s koncem světa, ačkoliv žádný takový text v Nostradamově díle neexistuje [2]. Nostradamova „úspěšnost“ tedy spočívá v tzv. postdikci – přiřazování významu textu až poté, co se událost stane.
+Nejznámější příklady údajně „splněných“ předpovědí vznikly buď chybným výkladem, nebo přímým falzifikátem:
+- **Adolf Hitler („Hister“):** Často citovaný odkaz na jméno „Hister“ ve skutečnosti odkazuje na latinský název pro dolní tok řeky Dunaj, nikoliv na příjmení nacistického diktátora. Spojitost s Hitlerem vznikla až zpětně po druhé světové válce.
+- **Útoky z 11. září 2001:** Čtyřverší, která se bezprostředně po pádu věží WTC šířila po internetu, byla podle ověření serveru Snopes podvrhem. Šlo buď o smyšlené verše vytvořené na internetu jako ukázka toho, jak snadno lze abstraktním jazykem napsat „proroctví“, nebo o umělou montáž nesouvisejících řádků vytržených z kontextu (včetně pasáže z verše týkajícího se původně července 1999).
+- **Zneužívání k propagandě a hoaxům:** Nostradamovy texty byly v minulosti opakovaně upravovány a zneužívány k aktuálním účelům – například za druhé světové války je německá propaganda využívala k ovlivňování morálky a na internetu se pravidelně objevují zcela vymyšlené citáty (například o migrantech jako „sarančatech“).
 
 ## Šíření v ČR/SR
-- Blesk.cz — článek — pravidelné každoroční publikování „děsivých proroctví“ Nostradama pro nadcházející rok, využívající senzacechtivé titulky — https://www.blesk.cz/clanek/zpravy-svet/761595/nostradamova-proroctvi-na-rok-2024-hrozi-nam-namorni-valka-i-novy-papez.html
-- Aeronet.news — článek — propojování Nostradamových veršů s aktuální geopolitickou situací, válkou na Ukrajině a narativy o hrozícím jaderném konfliktu — https://aeronet.news/nostradamus-predpovedel-valku-v-evrope-na-rok-2022/
-- Badatel.net — článek — slovenský web zaměřený na alternativní medicínu a esoteriku, interpretující proroctví jako varování před globálními elitami a technologickou kontrolou lidstva — [archiv nedostupný]
-- Dotyk.cz — článek — lifestylový magazín publikující přehledy údajně splněných proroctví včetně interpretací o Napoleonovi a Hitlerovi — https://www.dotyk.cz/magazin/nostradamus-proroctvi-hitler-napoleon/
+- **Blesk.cz:** *Věštec Nostradamus o roce 2027: Nález bájného pokladu i zvrat na Blízkém východě* (2027) — https://www.blesk.cz/clanek/zpravy-pribehy/855510/vestec-nostradamus-o-roce-2027-nalez-bajneho-pokladu-i-zvrat-na-blizkem-vychode.html
+- **Manipulátoři.cz (fact-check):** *HOAX: Nostradamus o migraci a sarančatech* (2018) — https://manipulatori.cz/hoax-nostradamus-o-migraci-a-sarancatech/
 
-## Debunking v ČR/SR
-- Manipulátoři.cz — analýza — Nostradamus a továrna na absurditu — [manipulatori.cz](https://manipulatori.cz/nostradamus-a-tovarna-na-absurditu/)
-- Manipulátoři.cz — fact-check — hoax: Nostradamus o migraci a sarančatech — [manipulatori.cz](https://manipulatori.cz/hoax-nostradamus-o-migraci-a-sarancatech/)
 
 ## Zdroje
-- [1] Snopes: False Nostradamus 9/11 Prophecy — https://www.snopes.com/fact-check/nostradamus-911-predicts/
-- [2] Reuters: Fact Check: Nostradamus did not predict the Notre Dame fire — https://www.reuters.com/article/idUSKCN1RS1S7/
-- [3] Britannica: Nostradamus Biography and Prophecies — https://www.britannica.com/biography/Nostradamus
-- [4] Scientific American: The Psychology of Prophecy — https://www.scientificamerican.com/article/the-psychology-of-prophecy/
-- [5] AFP Fact Check: Misleading Nostradamus claims about 2024 — https://factcheck.afp.com/doc.afp.com.349L4U8
+- [1] **Snopes:** *Did Nostradamus Predict the 9/11 Attacks?* (2001) — https://www.snopes.com/fact-check/nostradamus-911-prediction/
+- [2] **Český rozhlas Plus:** *Do vizí věštců vstupují ruští trollové i dodatečné interpretace. Co Nostradamus soudil o roce 2021?* (2021) — https://plus.rozhlas.cz/do-vizi-vestcu-vstupuji-rusti-trollove-i-dodatecne-interpretace-co-nostradamus-8394986
+- [3] **Faith Fact Check:** *Did Nostradamus predict the future?* (2026) — https://faithfactcheck.com/did-nostradamus-predict-the-future/
