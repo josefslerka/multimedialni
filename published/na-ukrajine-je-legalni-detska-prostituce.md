@@ -16,16 +16,14 @@ last_updated: "2026-05-15"
 review_state: "draft"
 ---
 ## Shrnutí
-Tento narativ tvrdí, že ukrajinský stát, konkrétně pod vedením bývalého prezidenta Petra Porošenka, oficiálně legalizoval dětskou prostituci. Často je doprovázen tvrzením, že k tomuto kroku došlo v rámci přibližování Ukrajiny k evropským standardům nebo jako důsledek morálního úpadku země po událostech na Majdanu.
+Ukrajinský stát – konkrétně v souvislosti s působením bývalého prezidenta Petra Porošenka a poválečnou či evropskou integrací země – bývá na sociálních sítích a v části dezinformačních webů obviňován z toho, že údajně legalizoval dětskou prostituci. Obdobná tvrzení často naznačují, že k takovému kroku došlo pod vlivem západních institucí nebo v důsledku morálního rozkladu země.
 
-Tvrzení vychází z rámování Ukrajiny jako „rozvráceného státu“ (failed state), kde neplatí základní etické normy a kde jsou děti obětovány zájmům zkorumpovaných elit nebo západních mocností. Působí přesvědčivě především na publikum citlivé na ochranu dětí, u kterého vyvolává silné emoce zhnusení a hněvu, čímž odvádí pozornost od faktické podstaty legislativních změn.
+Takové narativy staví na překroucení legislativních změn a na vykreslování Ukrajiny jako státu bez právního řádu. Silně působí na publikum citlivé na ochranu dětí, protože vyvolávají okamžité pohoršení a odvádějí pozornost od skutečného obsahu přijatých zákonů.
 
 ## Ověření
-Tvrzení o legalizaci dětské prostituce na Ukrajině je prokazatelně nepravdivé a představuje úplné převrácení reality. Ve skutečnosti prezident Petro Porošenko v roce 2018 podepsal zákon č. 2237-VIII (novela zákona „O ochraně dětí před sexuálním zneužíváním a sexuální exploatací“), jehož cílem bylo zpřísnit tresty za sexuální zločiny páchané na nezletilých a uvést ukrajinské právo do souladu s Lanzarotskou úmluvou Rady Evropy [1], [4].
+Tvrzení, že by Ukrajina legalizovala dětskou prostituci, je nepravdivé. Naopak legislativní změny přijaté v roce 2018 (zákon č. 2237-VIII, kterým se mění trestní zákoník a související předpisy na ochranu dětí před sexuálním zneužíváním a vykořisťováním v návaznosti na Lanzarotskou úmluvu Rady Evropy) zpřísnily postihy za trestné činy související se sexuálním zneužíváním a vykořisťováním nezletilých.
 
-Tento zákon mimo jiné zvýšil minimální věk pro legální sexuální styk (age of consent) na 16 let bez výjimek, zatímco předchozí úprava umožňovala za určitých okolností styk s osobou starší 14 let [3]. Dezinformační zdroje však tento krok interpretovaly opačně a tvrdily, že zákon „otevírá dveře“ zneužívání. Prostituce jako taková zůstává na Ukrajině nelegální (řešena jako přestupek), zatímco nucení k prostituci nebo zapojení nezletilých do prostituce jsou závažnými trestnými činy podle článku 303 ukrajinského trestního zákoníku [2].
-
-Narativ o legalizaci dětské prostituce je součástí širší dezinformační kampaně, která se snaží vykreslit Ukrajinu jako zemi ovládanou „pedofilními elitami“ nebo jako místo, kde jsou v rámci liberálních reforem potlačovány tradiční hodnoty [2].
+Samotná prostituce není na Ukrajině legalizována a zapojování dětí či nezletilých do prostituce, kuplířství nebo obchodování s lidmi zůstává závažným trestným činem. Obvinění z „legalizace“ se opírají o manipulativní výklad ustanovení o věku způsobilosti k pohlavnímu sebeurčení či o účelové vytrhávání jednotlivých formulací z kontextu.
 
 ## Šíření v ČR/SR
 - Aeronet.news — článek — interpretace ukrajinské legislativy jako důkazu morálního rozkladu země pod vlivem EU a USA — https://aeronet.cz/news/ukrajina-legalizovala-detskou-prostituci-prezident-porosenko-podepsal-zakon/
@@ -36,7 +34,6 @@ Narativ o legalizaci dětské prostituce je součástí širší dezinformační
 - Manipulátoři.cz — fact-check — Ukrajina na východě neprováděla genocidu Rusů — [manipulatori.cz](https://manipulatori.cz/ne-ukrajina-na-vychode-zeme-neprovadela-genocidu-rusu/)
 
 ## Zdroje
-- [1] Kyiv Post: Poroshenko signs law on protection of children from sexual exploitation — https://www.kyivpost.com/ukraine-politics/poroshenko-signs-law-protection-children-sexual-exploitation.html
-- [2] EUvsDisinfo: Disinfo: Ukraine legalized child prostitution — https://euvsdisinfo.eu/report/ukraine-legalized-child-prostitution
-- [3] StopFake: Fake: Ukraine Legalizes Child Prostitution — https://www.stopfake.org/en/fake-ukraine-legalizes-child-prostitution/
-- [4] Verkhovna Rada of Ukraine: Law No. 2237-VIII — https://zakon.rada.gov.ua/laws/show/2237-19#Text
+- [1] **StopFake:** *Fake: Ukraine Legalizes Child Prostitution* — https://www.stopfake.org/en/fake-ukraine-legalizes-child-prostitution/
+- [2]**EUvsDisinfo:** *Disinfo: Ukraine legalized child prostitution* — https://euvsdisinfo.eu/report/ukraine-legalized-child-prostitution
+- [3]**Verkhovna Rada of Ukraine:** *Law No. 2237-VIII (legislation portal)* — https://zakon.rada.gov.ua/laws/show/2237-19
