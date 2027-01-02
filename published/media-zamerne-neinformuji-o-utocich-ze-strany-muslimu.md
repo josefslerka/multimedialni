@@ -17,29 +17,24 @@ last_updated: "2026-05-14"
 review_state: "draft"
 ---
 ## Shrnutí
-Tento narativ tvrdí, že mainstreamová média (často označovaná jako „systémová“ nebo „prorežimní“) systematicky a záměrně zamlčují, podhodnocují nebo zkreslují informace o trestných činech, teroristických útocích a sexuálním násilí páchaném muslimy nebo migranty. Podle této teorie je cílem médií chránit politiku multikulturalismu, zabránit nárůstu protiimigračních nálad a plnit zadání politických elit, které údajně usilují o islamizaci Evropy.
+Mainstreamová média v Evropě i ve světě bývají na sociálních sítích a v části alternativních médií pravidelně obviňována z toho, že systematicky a záměrně zamlčují, podhodnocují nebo zkreslují informace o trestných činech, teroristických útocích a sexuálním násilí páchaném muslimy nebo migranty. Cílem takového počínání má být údajná ochrana politiky multikulturalismu, bránění nárůstu protiimigračních nálad a naplňování politického zadání evropských elit.
 
-Tvrzení vychází z logiky nedůvěry v instituce a z konceptu „Lügenpresse“ (prolhaný tisk). Působí přesvědčivě především díky selektivnímu výběru událostí, kdy je zpoždění v informování nebo dodržování etických standardů (např. neuvádění etnicity pachatele, pokud není relevantní) interpretováno jako důkaz spiknutí a cenzury. Narativ se masivně rozšířil po událostech v Kolíně nad Rýnem na přelomu let 2015 a 2016, kdy média informovala o hromadném obtěžování žen se zpožděním několika dní.
+Obdobná tvrzení staví na hluboké nedůvěře v tradiční instituce a média a využívají jevu, kdy je opožděné informování redakcí nebo dodržování novinářských etických pravidel (například neuvádění etnicity či vyznání pachatele bez přímé souvislosti s činem) vykládáno jako důkaz cenzury a organizovaného spiknutí. Výrazný impuls tomuto přesvědčení daly události na silvestra přelomu let 2015 a 2016 v německém Kolíně nad Rýnem, o nichž část tamních médií informovala s několikadenním zpožděním.
 
 ## Ověření
-Analýza zpravodajství ukazuje, že tvrzení o plošném zamlčování útoků je nepravdivé. Velké teroristické útoky (Paříž 2015, Nice 2016, Manchester 2017) byly předmětem masivního a okamžitého pokrytí ve všech světových i lokálních médiích [1]. Kriminalita páchaná migranty je v médiích běžně tematizována, pokud je potvrzena policií a má zpravodajskou hodnotu.
+Analýza zpravodajství ukazuje, že tvrzení o plošném zamlčování útoků je nepravdivé. Velké teroristické útoky (Paříž 2015, Nice 2016, Manchester 2017) byly předmětem masivního a okamžitého pokrytí ve všech světových i lokálních médiích. Kriminalita páchaná migranty je v médiích běžně tematizována, pokud je potvrzena policií a má zpravodajskou hodnotu.
 
-Zavádějící prvek narativu spočívá v interpretaci novinářské etiky. Mnohé evropské redakce se řídí etickými kodexy (např. německý Pressekodex), které doporučují neuvádět národnost, rasu nebo náboženské vyznání podezřelých, pokud to nemá přímou souvislost s činem, aby se předešlo kolektivní stigmatizaci [2]. Kritici toto pravidlo mylně zaměňují za cenzuru.
+Zavádějící prvek narativu spočívá v interpretaci novinářské etiky. Mnohé evropské redakce se řídí etickými kodexy (např. německý Pressekodex), které doporučují neuvádět národnost, rasu nebo náboženské vyznání podezřelých, pokud to nemá přímou souvislost s činem, aby se předešlo kolektivní stigmatizaci. Kritici toto pravidlo mylně zaměňují za cenzuru.
 
-Reálným základem, který narativ překrucuje, jsou selhání v rychlosti informování. V případě silvestrovských oslav v Kolíně nad Rýnem (2015/2016) veřejnoprávní stanice ZDF skutečně připustila chybu, když o rozsahu útoků neinformovala v hlavních zprávách hned následující den [3]. Toto selhání však nebylo výsledkem centrálního spiknutí, ale špatného vyhodnocení situace editory a nedostatku ověřených informací od policie v prvních hodinách. Od té doby jsou média k těmto tématům výrazně citlivější, což paradoxně vede k tomu, že alternativní zdroje obviňují média z cenzury i v případech, kdy média o incidentu informují, ale nepoužívají dostatečně radikální slovník.
+Reálným základem, který narativ překrucuje, jsou selhání v rychlosti informování. V případě silvestrovských oslav v Kolíně nad Rýnem (2015/2016) veřejnoprávní stanice ZDF skutečně připustila chybu, když o rozsahu útoků neinformovala v hlavních zprávách hned následující den. Toto selhání však nebylo výsledkem centrálního spiknutí, ale špatného vyhodnocení situace editory a nedostatku ověřených informací od policie v prvních hodinách. Od té doby jsou média k těmto tématům výrazně citlivější, což paradoxně vede k tomu, že alternativní zdroje obviňují média z cenzury i v případech, kdy média o incidentu informují, ale nepoužívají dostatečně radikální slovník.
 
 ## Šíření v ČR/SR
-- Parlamentní listy — článek — pravidelné rubriky a titulky naznačující, že „mainstream mlčí“ o kriminalitě migrantů v západní Evropě — [www.parlamentnilisty.cz](https://www.parlamentnilisty.cz/)
-- Protiproud — komentář — interpretace redakčních standardů jako nástroje „bruselské totality“ k potlačení pravdy o islámu — [protiproud.info](https://protiproud.info/)
-- Aeronet — článek — teorie o tajných směrnicích pro novináře, které zakazují psát negativně o muslimech — [aeronet.news](https://aeronet.news/)
-- Slobodný vysielač — video/rozhovor — diskuse o „mediální blokádě“ nepohodlných informací z migračních tras.
-
-## Debunking v ČR/SR
-- Manipulátoři.cz — analýza — manipulační techniky dezinformačních webů — [manipulatori.cz](https://manipulatori.cz/manipulacni-techniky-dezinformacnich-webu/)
+- **Férová migrační politika (analýza veřejné debaty):** *Mýtus o migrantech a kriminalitě: Co říkají data?* (2025) — https://www.ferovamigracnipolitika.cz/mytus-o-migrantech-a-kriminalite-co-rikaji-data/
+- **Migrace nemá se zvýšenou kriminalitou nic společného** - https://news.refresher.cz/177130-Migrace-nema-se-zvysenou-kriminalitou-nic-spolecneho-prokazala-studie-Kriminalita-a-pocet-imigrantu-nekoreluje
+  
 
 ## Zdroje
-- [1] Reuters: Fact check: Media coverage of attacks — https://www.reuters.com/article/factcheck-media-attacks-idUSL1N2P91S0
-- [2] Presserat: German Press Code (Guideline 12.1) — https://www.presserat.de/pressekodex.html
-- [3] BBC: Cologne New Year's Eve: What happened? — https://www.bbc.com/news/world-europe-35250903
-- [4] Demagog.cz: Analýza mediálního pokrytí migrační krize — https://demagog.cz/stranky/analyzy
-- [5] European Journalism Observatory: Reporting on Migration and Refugees — https://en.ejo.ch/ethics-quality/how-europe-media-covered-migration-crisis
+- [1] **INFO.CZ:** *Dvojí metr. O útocích muslimů média informují pětkrát více než o těch, které spáchali nemuslimové* (2017) — https://www.info.cz/zpravodajstvi/strategie/dvoji-metr-o-utocich-muslimu-media-informuji-petkrat-vice-nez-o-tech-ktere-spachali-nemuslimove
+-[2] **Deutscher Presserat:** *Practice Guidelines – Guideline 12.1 of the Press Code* — https://www.presserat.de/files/presserat/dokumente/download/Practice%20Guidelines%2012_1.pdf
+-[3] **Deutscher Presserat:** *Leitsätze zur Richtlinie 12.1 - Berichterstattung über Straftaten* (2017) — https://www.presserat.de/leitsaetze-zur-richtlinie-12-1.html
+-[4] **The Correspondent:** *News after the fact. Reporting on New Year's Eve in Cologne, with hindsight* (2016) — https://thecorrespondent.com/4403/news-after-the-fact-reporting-on-new-years-eve-in-cologne-with-hindsight/1074186014132-d7565219
