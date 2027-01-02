@@ -16,16 +16,16 @@ last_updated: "2026-05-15"
 review_state: "draft"
 ---
 ## Shrnutí
-Tento narativ tvrdí, že americký Národní úřad pro letectví a vesmír (NASA) záměrně skrývá důkazy o existenci starověké mimozemské civilizace na Měsíci. Hlavním důkazem mají být tři propojené kopulovité stavby v kráteru Aristarchus, které na satelitních snímcích identifikoval Scott C. Waring. Součástí tvrzení je obvinění, že NASA a společnost Google aktivně mažou obrazový materiál a digitální stopy, které by existenci těchto struktur potvrzovaly.
+Americký Národní úřad pro letectví a vesmír (NASA) bývá v části online prostoru obviňován z toho, že záměrně skrývá důkazy o existenci starověké mimozemské civilizace na Měsíci. Jako údajný důkaz se nejčastěji uvádějí tvary v měsíčním kráteru Aristarchus, které amatérští „lovci UFO“ – například Scott C. Waring – označují za umělé stavby či propojené kopule o rozměrech stovek metrů. Součástí podobných tvrzení bývá i obvinění, že NASA a další technologické společnosti snímky upravují, přesvětlují nebo mažou, aby existenci těchto objektů před veřejností utajily.
 
-Teorie vychází z hluboké nedůvěry k oficiálním vědeckým a vládním institucím, které jsou v tomto rámci vnímány jako strážci „zakázaného vědění“. Pro příznivce je narativ přesvědčivý díky kombinaci vizuálních anomálií na nekvalitních snímcích a logiky spiknutí, kde absence jasných důkazů není brána jako vyvrácení, ale jako potvrzení probíhajícího utajování a cenzury.
+Podobné závěry staví na hluboké nedůvěře vůči oficiálním vědeckým a vládním institucím, které jsou vnímány jako strážci „zakázaných informací“. Přesvědčivě působí především kombinace vizuálních detailů na nekvalitních či upravených snímcích a logiky spiknutí, kde absence jasných důkazů není chápána jako vyvrácení, ale jako potvrzení probíhajícího utajování a cenzury.
 
 ## Ověření
-Tvrzení o umělých stavbách v kráteru Aristarchus je prokazatelně nepravdivé a zakládá se na nesprávné interpretaci geologických útvarů. Kráter Aristarchus je jedním z nejjasnějších míst na Měsíci díky vysokému albedu (odrazivosti) vyvrženého materiálu, což při určitém úhlu osvětlení vytváří na snímcích s nízkým rozlišením optické klamy [1]. Detailní snímky z mise Lunar Reconnaissance Orbiter (LRO) s vysokým rozlišením ukazují, že domnělé „kopule“ jsou ve skutečnosti přirozené vyvýšeniny, balvany a stíny vzniklé dopadem meteoritu [2].
+Představa o umělých stavbách či mimozemské základně v kráteru Aristarchus neodpovídá geologické realitě ani datům z kosmických sond. Kráter Aristarchus (o průměru 40 kilometrů a hloubce zhruba 2,7 až 3,7 km) je jedním z nejjasnějších a geologicky nejrozmanitějších útvarů na přivrácené straně Měsíce. Díky vysoké odrazivosti (albedu) mladého vyvrženého materiálu je snadno pozorovatelný i dalekohledem a na fotografiích pořízených pod různým úhlem osvětlení vytváří výrazné kontrasty mezi světlými a tmavými pruhy hornin. Detailní snímky z kamery LROC (*Lunar Reconnaissance Orbiter Camera*) na sondě NASA ukazují, že domnělé „struktury“ jsou ve skutečnosti přirozené geologické formace – centrální vrcholek kráteru (vysoký asi 300 metrů), vyvržené balvany, terasovité sesuvy stěn a stíny dopadajícího světla.
 
-Psychologickým základem tohoto narativu je pareidolie, tedy schopnost lidského mozku rozpoznávat známé vzorce (např. budovy nebo tváře) v náhodných datech [3]. Scott C. Waring je známý identifikací stovek podobných „anomálií“ na Marsu i Měsíci, které vědecká komunita opakovaně vysvětlila jako hru světla a stínu na skalnatém povrchu.
+Z hlediska psychologie stojí za rozpoznáváním „budov“ nebo „kopulí“ na planetárních snímcích jev zvaný **pareidolie** – přirozená tendence lidského mozku hledat a doplňovat známé vzorce v náhodných a neostrých tvarech. Úpravou jasu a kontrastu na digitálních fotografiích navíc vznikají obrazové artefakty a šum, které lze snadno mylně zaměnit za ostré hrany umělých objektů.
 
-Obvinění z cenzury ze strany NASA a Google je zavádějící. NASA veškerá data z mise LRO zveřejňuje v rámci systému Planetary Data System (PDS), kde jsou přístupná vědcům i veřejnosti v surové podobě [1]. Rozdíly v zobrazení struktur na různých platformách (např. Google Moon vs. surová data NASA) jsou dány procesem komprese dat, skládáním snímků z různých časů a různým rozlišením podkladových map, nikoliv cíleným mazáním důkazů.
+Obvinění z cenzury ze strany NASA jsou v přímém rozporu s tím, jak agentura s daty z mise *Lunar Reconnaissance Orbiter* (LRO) nakládá. Veškeré pořízené snímky i vědecká měření jsou veřejně a v nezpracované podobě archivovány v systému **NASA Planetary Data System (PDS)** a zpřístupňovány výzkumníkům i veřejnosti prostřednictvím portálu LROC. Rozdíly mezi různými mapovými vrstvami či webovými prohlížeči (například mezi amatérskými snímky a mozaikami sondy) vznikají skládáním fotografií z různých časů, odlišným úhlem dopadu slunečního světla, rozdílným rozlišením a kompresí dat, nikoliv cíleným mazáním důkazů.
 
 ## Šíření v ČR/SR
 - Dotyk.cz — článek — reportáž o tvrzeních Scotta Waringa ohledně staveb na Měsíci a údajné cenzuře NASA — [www.dotyk.cz](https://www.dotyk.cz/magazin/mesic-ufo-zakladna-30000615.html)
@@ -37,7 +37,7 @@ Obvinění z cenzury ze strany NASA a Google je zavádějící. NASA veškerá d
 - Manipulátoři.cz — analýza — víra v návštěvy mimozemšťanů roste kvůli nedůvěře — [manipulatori.cz](https://manipulatori.cz/vira-v-navstevy-mimozemstanu-roste-ne-kvuli-dukazum-ale-kvuli-neduvere-a-chaosu/)
 
 ## Zdroje
-- [1] NASA LRO: Aristarchus Spectacular! — https://www.lroc.asu.edu/posts/518
-- [2] NASA Planetary Data System (PDS) — https://pds.nasa.gov/
-- [3] Scientific American: Patternicity: Finding Meaningful Patterns in Meaningless Noise — https://www.scientificamerican.com/article/patternicity-finding-meaningful-patterns/
-- [4] Reuters Fact Check: NASA images do not show 'alien base' on the Moon — https://www.reuters.com/article/factcheck-nasa-moon-idUSL1N2P41W1
+- [1] **Lunar Reconnaissance Orbiter Camera (LROC / NASA / ASU):** *Aristarchus Crater* (2018) — https://lroc.im-ldi.com/images/1022
+- [2] **NASA Science:** *LRO Publications (včetně odkazů na NASA Planetary Data System)* (2025) — https://science.nasa.gov/mission/lro/lro-publications/
+- [3] **Wikipedia (en):** *Aristarchus (crater)* — https://en.wikipedia.org/wiki/Aristarchus_(crater)
+- [4] **Wikipedie (cs):** *Aristarchus (kráter)* — https://cs.wikipedia.org/wiki/Aristarchus_(kr%C3%A1ter)
