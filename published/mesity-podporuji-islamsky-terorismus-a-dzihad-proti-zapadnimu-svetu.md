@@ -16,26 +16,25 @@ last_updated: "2026-05-14"
 review_state: "draft"
 ---
 ## Shrnutí
-Tento narativ tvrdí, že mešity v západních zemích neslouží primárně k náboženským účelům, ale fungují jako logistická centra pro islámský terorismus, sklady zbraní a místa pro radikalizaci muslimů k vedení džihádu proti většinové společnosti. Mešity jsou v tomto rámci vykreslovány jako „trojské koně“ nebo předsunuté vojenské základny islámské expanze, které zneužívají náboženskou svobodu k podkopávání demokratického zřízení.
+Mešity a muslimské modlitebny v západních zemích bývají ve veřejném prostoru a na části sociálních sítí vykreslovány nikoliv jako náboženská centra, ale jako logistická zázemí pro terorismus, sklady zbraní a místa pro nábor k násilnému džihádu. V tomto pojetí fungují jako takzvaní „trojští koně“, kteří zneužívají náboženskou svobodu k podkopávání demokratického zřízení a k postupnému ovládání evropských států.
 
-Tvrzení vychází z logiky kolektivní viny a generalizace izolovaných incidentů, kdy v některých modlitebnách skutečně docházelo k šíření extremistických myšlenek. Pro příjemce může být narativ přesvědčivý díky spojení strachu z neznámého kulturního prostředí s reálnými zprávami o teroristických útocích, což vytváří dojem bezprostředního ohrožení vycházejícího z každého muslimského náboženského centra.
+Podobné zjednodušení staví na principu kolektivní viny a zevšeobecňování izolovaných případů, kdy v konkrétních modlitebnách skutečně docházelo k šíření extremistických postojů. Spojení reálných zpráv o teroristických útocích se strachem z neznámého kulturního prostředí pak vyvolává dojem bezprostředního bezpečnostního rizika vycházejícího z každého muslimského náboženského zařízení.
 
 ## Ověření
-Bezpečnostní složky v evropských zemích (např. německý Spolkový úřad pro ochranu ústavy nebo francouzské ministerstvo vnitra) potvrzují, že malá část mešit a modliteben může být pod vlivem radikálních směrů, jako je salafismus [1]. V reakci na konkrétní hrozby dochází v zemích jako Francie nebo Rakousko k uzavírání mešit, které prokazatelně šíří nenávist nebo podněcují k násilí [2].
+Zásahy státních úřadů v evropských zemích potvrzují, že určitá část mešit a modliteben může být spojena s radikálními směry, jako je salafismus, nebo s projevy nenávisti. Francouzský ministr vnitra Gérald Darmanin v listopadu 2020 oznámil, že od května 2017 úřady kvůli extremismu uzavřely 43 mešit, a o měsíc později spustil prověrky dalších 76 zařízení podezřelých z podpory takzvaného separatismu. Podobně v roce 2018 rakouská vláda oznámila uzavření sedmi mešit a přezkoumání povolení k pobytu pro několik imámů v rámci boje proti politickému islámu a zahraničnímu financování náboženských skupin. Tyto kroky však vždy cílí na konkrétní identifikované problematické objekty a kazatele, nikoliv na drtivou většinu běžných náboženských a komunitních institucí v Evropě.
 
-Narativ je však zavádějící v tom, že tyto případy prezentuje jako normu. Drtivá většina mešit v Evropě funguje jako standardní náboženské a komunitní instituce, které se od terorismu distancují. Experti na radikalizaci naopak upozorňují, že k náboru teroristů dochází v posledních letech primárně v soukromých bytech, věznicích nebo v online prostředí, nikoliv ve veřejně přístupných mešitách, které jsou pod dohledem komunity i státu [3]. Tvrzení o masovém skladování zbraní v mešitách nebyla v rámci plošných kontrol v evropských zemích nikdy potvrzena jako systémový jev.
+Představa, že veřejně přístupné mešity jsou dnes hlavním místem pro nábor a výcvik teroristů, neodpovídá současným zjištěním bezpečnostních expertů. Studie Combating Terrorism Center při West Pointu z července 2025 ukazuje, že proces radikalizace osamělých útočníků v Evropě se v posledních letech výrazně přesunul do online prostoru. Zásadní roli v něm hrají algoritmy sociálních sítí – především TikToku a Instagramu – a následný přesun do uzavřených skupin na šifrovaných platformách, jako je Telegram.
+
+Zpráva sítě Radicalisation Awareness Network (RAN) při Evropské komisi rovněž upozorňuje na složitost celého procesu: internet sice sám o sobě radikalizaci nezpůsobuje, ale usnadňuje šíření extremistické propagandy, propojuje izolované jednotlivce a přispívá k normalizaci konspiračních teorií, přičemž v reálném světě hrají klíčovou roli offline vazby a osobní krize. Plošná tvrzení o systematickém využívání evropských mešit jako skladů zbraní nebyla oficiálními vládními zásahy potvrzena jako obecný jev.
 
 ## Šíření v ČR/SR
-- Parlamentní listy — článek/komentář — publikování textů varujících před mešitami jako „centry nenávisti“ a „líhněmi džihádistů“ bez uvedení kontextu — [www.parlamentnilisty.cz](https://www.parlamentnilisty.cz/)
-- Aeronet — článek — rámování mešit jako vojenských základen islámské invaze do Evropy — [aeronet.news](https://aeronet.news/)
-- Protiproud — komentář — interpretace výstavby mešit jako aktu nepřátelského obsazování území a přípravy na džihád — [protiproud.info](https://protiproud.info/)
-- Sputnik Česká republika — článek — selektivní informování o uzavírání mešit v zahraničí s cílem vyvolat dojem, že každá mešita představuje bezpečnostní riziko — [cz.sputniknews.com](https://cz.sputniknews.com/)
+- **Tajemství teroru u Saúdů. Krev na svatých místech islámu špiní sunnitského lva** https://www.lidovky.cz/svet/tajemstvi-teroru-u-saudu-krev-na-svatych-mistech-islamu-spini-sunnitskeho-lva.A160707_144026_ln_zahranici_msl
 
-## Debunking v ČR/SR
-- Manipulátoři.cz — analýza — vše co jste chtěli vědět o islámu, muslimští strašáci — [manipulatori.cz](https://manipulatori.cz/vse-co-jste-chteli-vedet-o-islamu-aneb-muslimsti-strasaci/)
 
 ## Zdroje
-- [1] Bundesamt für Verfassungsschutz: Islamismus und islamistischer Terrorismus — https://www.verfassungsschutz.de/DE/themen/islamismus-und-islamistischer-terrorismus/islamismus-und-islamistischer-terrorismus_node.html
-- [2] BBC: France has closed 21 mosques in recent months, minister says — https://www.bbc.com/news/world-europe-59633633
-- [3] Reuters: Fact Check-No evidence of weapons caches in German mosques — https://www.reuters.com/article/factcheck-mosques-germany-idUSL1N2P91S8/
-- [4] Ministerstvo vnitra ČR: Čtvrtletní zprávy o extremismu — https://www.mvcr.cz/clanek/extremismus-vyrocni-zpravy-o-strategii-boje-proti-extremismu.aspx
+- [1] **The Guardian:** *France cracks down on 76 mosques suspected of 'separatism'* (2020) — https://www.theguardian.com/world/2020/dec/03/france-crackdown-76-mosques-suspected-separatism
+- [2]**U.S. Department of State:** *2020 Report on International Religious Freedom: France* — https://2021-2025.state.gov/reports/2020-report-on-international-religious-freedom/france/
+- [3]**Al Jazeera:** *Austria to shut 7 mosques and could expel dozens of imams* (2018) — https://www.aljazeera.com/news/2018/6/8/austria-to-shut-7-mosques-and-could-expel-dozens-of-imams
+- [4]**CBC News:** *Austria says it will shut down several mosques* (2018) — https://www.cbc.ca/news/world/austria-closing-mosques-1.4697482
+- [5]**Combating Terrorism Center at West Point:** *From TikTok to Terrorism? The Online Radicalization of European Lone Attackers* (2025) — https://ctc.westpoint.edu/from-tiktok-to-terrorism-the-online-radicalization-of-european-lone-attackers-since-october-7-2023/
+- [6] **European Commission (RAN):** *Online Radicalisation: What We Know* (2023) — https://home-affairs.ec.europa.eu/system/files/2023-11/RAN-online-radicalisation_en.pdf
