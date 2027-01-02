@@ -17,26 +17,21 @@ last_updated: "2026-05-15"
 review_state: "draft"
 ---
 ## Shrnutí
-Tento narativ tvrdí, že ukrajinská vojenská pilotka Nadia Savchenko je stoupenkyní nacistické ideologie a že se v červnu 2014 přímo podílela na úmyslném zavraždění dvou ruských novinářů, Igora Korneljuka a Antona Vološina, během bojů na východní Ukrajině. Podle této verze měla Savchenko navést dělostřeleckou palbu na skupinu civilistů a novinářů z nenávisti k ruskému národu.
+Ukrajinská vojenská pilotka Nadija Savčenková bývá v ruské válečné propagandě a v části alternativních médií vykreslována jako stoupenkyně nacistické ideologie, která se v červnu 2014 měla přímo podílet na úmyslném zavraždění dvou ruských novinářů – Igora Korneljuka a Antona Vološina – během bojů na východě Ukrajiny. Podle této verze údajně navedla minometnou či dělostřeleckou palbu na skupinu civilistů a novinářů z nenávisti k ruskému národu.
 
-Tvrzení vychází z širšího rámce ruské válečné propagandy, která se snaží vykreslit ukrajinské ozbrojené síly a dobrovolnické prapory jako neonacistické formace páchající válečné zločiny. Příběh o „vražedkyni v uniformě“ sloužil k mobilizaci ruského veřejného mínění a k ospravedlnění ruské intervence na Ukrajině jako nezbytné „denacifikace“.
+Podobné rámování zapadá do širší strategie, která se snaží vykreslit ukrajinské ozbrojené síly a dobrovolnické jednotky jako neonacistické formace páchající válečné zločiny. Příběh o „vražedkyni v uniformě“ sloužil především k mobilizaci ruského veřejného mínění a k ospravedlnění ruské vojenské intervence na východě Ukrajiny.
 
 ## Ověření
-Tvrzení o vině Nadii Savchenkové na smrti ruských novinářů bylo vyvráceno analýzou dat z mobilních sítí a svědeckými výpověďmi. Technické důkazy (tzv. billingy) předložené obhajobou prokázaly, že Savchenko byla zajata proruskými ozbrojenci z praporu „Zarja“ minimálně hodinu předtím, než došlo k ostřelování, při kterém novináři zahynuli [1], [2]. Ruský soud tyto důkazy odmítl vzít v potaz a v roce 2016 ji odsoudil k 22 letům vězení v procesu, který mezinárodní organizace jako Amnesty International označily za politicky motivovaný a nespravedlivý [3].
+Obvinění z odpovědnosti Nadiji Savčenkové za smrt ruských novinářů vyvrací technická data z mobilních sítí i svědecké výpovědi. Záznamy operátorů (billing) předložené obhajobou prokázaly, že Savčenková byla zajata proruskými ozbrojenci ještě předtím, než došlo k ostřelování, při kterém novináři zahynuli. Ona sama po celou dobu procesu trvala na tom, že nikdy nestřílela na neozbrojené civilisty, že byla unesena a nezákonně převezena přes hranice do Ruska.
 
-Obvinění z nacismu je v případě Savchenkové nepodložené. Ačkoliv působila v dobrovolnickém praporu Aidar, u kterého byly hlášeny případy porušování lidských práv, neexistují důkazy o tom, že by Savchenko osobně zastávala nacistickou ideologii nebo používala její symboliku [4]. Nálepka „nacista“ je v ruském dezinformačním ekosystému standardním nástrojem k dehumanizaci protivníka bez ohledu na jeho skutečné politické přesvědčení [5]. Savchenko byla nakonec v květnu 2016 vyměněna za dva agenty ruské vojenské rozvědky GRU zajaté na Ukrajině.
+Ruský soud v Doněcku v Rostovské oblasti však důkazy obhajoby odmítl vzít v potaz a v březnu 2016 ji odsoudil k 22 letům vězení za údajný podíl na vraždě dvou novinářů a nezákonné překročení hranic. Mezinárodní lidskoprávní organizace Amnesty International označila proces za hluboce zpolitizovaný a nespravedlivý a upozornila na závažná porušení práva na spravedlivý proces.
 
-## Šíření v ČR/SR
-- Aeronet — článek — Savchenko je označována za „vražedkyni“ a „ikonu ukrajinských nácků“, text zpochybňuje její nevinu i po propuštění — http://aeronet.cz/news/nadja-savcenko-je-doma-v-kyjeve-vymenili-ji-za-dva-rusy-prazska-kavarna-slavi-propusteni-vrazedkyne-ruskych-novinaru-pripravte-se-na-valku-vzkazala-pilotka-po-priletu/
-- Parlamentní listy — článek/komentář — publikování nekritických překladů ruských obvinění a vyjádření ruských politiků o její „nacistické minulosti“ — http://www.parlamentnilisty.cz/arena/monitor/Savcenkova-je-vrazedkyne-a-patri-do-vezeni-Rusky-soud-vynesl-verdikt-427354
-- Sputnik Česká republika — článek — systematické rámování procesu jako legitimního postupu proti válečné zločince — http://cz.sputniknews.com/svet/20160322/2644265/savcenkova-rozsudek-vezeni.html
-
-## Debunking v ČR/SR
-- Manipulátoři.cz — fact-check — lži a manipulace šířené ruskou propagandou — [manipulatori.cz](https://manipulatori.cz/lzi-a-manipulace-sirene-ruskou-propagandou-a-jaka-je-realita/)
+Také plošná nálepka „nacistka“ je nepodložená a v ruském informačním prostoru slouží jako standardní nástroj k dehumanizaci protivníka bez ohledu na jeho skutečné politické postoje. Savčenková sice krátce působila v dobrovolnickém praporu, sama ale jakékoliv obvinění z extremismu či nenávisti vůči civilistům odmítala. V květnu 2016 byla po dvou letech věznění vyměněna za dva ruské vojáky zadržené na Donbase a vrátila se na Ukrajinu.
 
 ## Zdroje
-- [1] BBC News: Nadia Savchenko: The most famous prisoner in Russia — https://www.bbc.com/news/world-europe-31615143
-- [2] Reuters: Ukrainian pilot Savchenko found guilty in Russian court — https://www.reuters.com/article/idUSKCN0WN0S2/
-- [3] Amnesty International: Russia: Guilty verdict against Nadiya Savchenko a ‘flawed’ end to a ‘politicized’ trial — https://www.amnesty.org/en/latest/news/2016/03/russia-guilty-verdict-against-nadiya-savchenko/
-- [4] EUvsDisinfo: Disinformation cases: Nadia Savchenko — https://euvsdisinfo.eu/report/nadia-savchenko-is-a-terrorist-and-a-killer/
-- [5] Human Rights Watch: Russia/Ukraine: The Case of Nadiya Savchenko — https://www.hrw.org/news/2016/03/21/russia/ukraine-case-nadiya-savchenko
+- [1] **Amnesty International:** *Russia: Savchenko found guilty following flawed trial* (2016) — https://www.amnesty.org/en/documents/eur46/3710/2016/en/
+- [2] **Amnesty International:** *Russia: Nadiya Savchenko must get a retrial after 'deeply politicized' guilty verdict* (2016) — https://www.amnesty.org/en/latest/news/2016/03/russia-nadiya-savchenko-must-get-a-retrial-after-deeply-politicized-guilty-verdict/
+- [3] **Radio Free Europe / Radio Liberty:** *Lawyers Say Savchenko Has Alibi* (2015) — https://www.rferl.org/a/lawyers-sat-savchenko-has-alibi/27157582.html
+- [4] **CBC News:** *Fate of Nadiya Savchenko, jailed Ukrainian air force pilot, in hands of Kremlin, say lawyers* (2016) — https://www.cbc.ca/news/world/nadiya-savchenko-pilot-trial-1.3425729
+- [5] **VOA News:** *Ukrainian Pilot Goes on Trial in Russia* (2015) — https://www.voanews.com/a/ukrainian-pilot-goes-on-trial-in-russia/2974460.html
+- [6] **ČT24 (Česká televize):** *Budoucí prezidentka Ukrajiny, nebo zrádkyně? Do Česka přijíždí pilotka a politička Savčenková* (2017) — https://ct24.ceskatelevize.cz/clanek/svet/budouci-prezidentka-ukrajiny-nebo-zradkyne-do-ceska-prijizdi-pilotka-a-politicka-savcenkova-103061
