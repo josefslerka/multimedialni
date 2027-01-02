@@ -17,29 +17,24 @@ last_updated: "2026-05-14"
 review_state: "draft"
 ---
 ## Shrnutí
-Tento narativ tvrdí, že muslimské komunity v Evropě, podporované migračními vlnami, plánují nebo aktivně připravují systematické vyhlazení nemuslimského obyvatelstva, nejčastěji křesťanů nebo Židů. Často je tento proces označován jako „nový holocaust“ nebo „obrácený holocaust“, přičemž šiřitelé tvrdí, že evropské elity tomuto vývoji nečinně přihlížejí nebo jej přímo podporují v rámci údajné islamizace kontinentu.
+Muslimské komunity v Evropě bývají v části veřejného prostoru a na sociálních sítích vykreslovány jako skupina, která údajně plánuje nebo připravuje systematické vyhlazení nemuslimského obyvatelstva – nejčastěji křesťanů nebo Židů. Pro tento údajný proces se používají výrazy jako „nový holocaust“ či „obrácený holocaust“, přičemž evropským elitám bývá připisována nečinnost nebo přímo podpora tohoto vývoje v rámci domnělé islamizace kontinentu.
 
-Tvrzení vychází z logiky existenčního ohrožení a teorie o „střetu civilizací“. Působí přesvědčivě především díky zneužívání historického traumatu holocaustu, který projektuje na současnou politickou situaci. Využívá strachu z demografických změn a teroristických útoků k vytvoření obrazu muslimů jako vnitřního nepřítele, jehož konečným cílem je fyzická likvidace původních obyvatel.
+Podobná tvrzení staví na logice existenčního ohrožení a představě o neřešitelném střetu civilizací. Silný emoční účinek vyvolávají především tím, že historické trauma holocaustu promítají do současné migrační a bezpečnostní situace a propojují reálné obavy z terorismu či demografických změn s obrazem muslimů jako vnitřního nepřítele.
 
 ## Ověření
-Neexistují žádné důkazy o tom, že by muslimské komunity v Evropě nebo jejich náboženští představitelé připravovali plán na systematické vyhlazování nemuslimů. Bezpečnostní složky evropských států monitorují radikální islamistické skupiny, které sice mohou hlásat násilí, ale jedná se o marginální okraj populace, nikoliv o organizovaný plán celého náboženského společenství [1].
+Neexistují žádné důkazy o tom, že by muslimské komunity v Evropě nebo jejich představitelé připravovali plán na systematické vyhlazování nemuslimů. Výroční zprávy Evropské unie o situaci a trendech v oblasti terorismu (EU TE-SAT), které sestavuje Europol na základě dat členských států, dlouhodobě ukazují, že násilné činy a přípravy útoků jsou dílem úzkého okruhu radikalizovaných jednotlivců a extremistických skupin, nikoliv organizovaným plánem celého náboženského společenství. V roce 2024 například členské státy EU nahlásily celkem 58 teroristických útoků (dokončených, neúspěšných i zmařených), z toho 24 bylo připsáno džihádistickému terorismu.
 
-Tvrzení o „novém holocaustu“ je prokazatelně nepravdivé a zavádějící. Demografické studie, například od Pew Research Center, ukazují, že i při vysoké míře migrace zůstane muslimská populace v Evropě v dohledné budoucnosti výraznou menšinou (odhadem kolem 10–14 % do roku 2050), což vylučuje možnost převzetí moci a realizaci genocidy [2]. Narativ zneužívá reálný problém radikalizace a terorismu k paušální kriminalizaci všech muslimů.
+Demografické projekce zároveň vyvracejí představu, že by muslimové měli v dohledné budoucnosti v Evropě získat většinu a převzít moc. Podle rozsáhlé studie amerického výzkumného centra Pew Research Center tvořili muslimové v roce 2016 přibližně 4,9 % evropské populace. I v nejextrémnějším modelovém scénáři „vysoké migrace“, který by předpokládal trvalé pokračování rekordních uprchlických vln z let 2014–2016, by jejich podíl do roku 2050 vzrostl zhruba na 14 % (ve středním scénáři bez pokračujících masových uprchlických vln na 11,2 % a při nulové migraci na 7,4 %). Také podle těchto odhadů by muslimové zůstali v Evropě výraznou menšinou.
 
-Reálným základem, který je v tomto narativu překroucen, je existence antisemitských postojů u části radikalizované muslimské mládeže a nárůst počtu antisemitských incidentů v Evropě. Tyto incidenty jsou však dokumentovány a řešeny orgány činnými v trestním řízení a nejsou součástí žádného koordinovaného plánu na genocidu [3].
+Reálným problémem, který bývá v podobných tvrzeních zveličován a dezinterpretován, je vysoká míra antisemitismu v Evropě. Průzkum Agentury Evropské unie pro základní práva (FRA) z roku 2024 potvrzuje, že naprostá většina evropských Židů považuje antisemitismus za vážný problém – 90 % respondentů se s ním setkalo online a 37 % zažilo v uplynulém roce antisemitské obtěžování. Tyto incidenty však zahrnují široké spektrum projevů napříč celou společností i online prostorem a úřady je sledují a řeší jako trestnou činnost či porušování základních práv, nikoliv jako důkaz koordinovaného plánu na genocidu.
 
 ## Šíření v ČR/SR
-- Parlamentní listy — článek — publikování komentářů a rozhovorů varujících před „krvavou lázní“ a vyhlazením Evropanů muslimy — https://www.parlamentnilisty.cz/arena/monitor/Muslimove-chteji-v-Evrope-rozpoutat-novy-holocaust-Varovani-ktere-v-Nemecku-vyvolalo-sok-418524
-- Protiproud — článek — texty o „islámské invazi“ jako nástroji na likvidaci bílé rasy a křesťanství — https://www.protiproud.info/politika/2154-islamizace-evropy-jako-novy-holocaust.htm
-- Slobodný vysielač — rozhovor — diskuse o hrozbě zániku evropské civilizace pod tlakem islámu.
-- Aeronet — článek — propojování migrace s plány na genocidu evropských národů řízenou globálními elitami.
-
-## Debunking v ČR/SR
-- Manipulátoři.cz — fact-check — Petr Hampl lže o budoucí muslimské většině v Evropě — [manipulatori.cz](https://manipulatori.cz/hoax-patr-hampl-lze-o-budouci-muslimske-vetsine-v-evropskych-zemich/)
+- **Manipulátoři.cz (fact-check):** *Petr Hampl lže o budoucí muslimské většině v evropských zemích* (2019) — https://manipulatori.cz/hoax-patr-hampl-lze-o-budouci-muslimske-vetsine-v-evropskych-zemich/
 
 ## Zdroje
-- [1] Europol: European Union Terrorism Situation and Trend Report (TE-SAT) — https://www.europol.europa.eu/publications-events/main-reports/tesat-report
-- [2] Pew Research Center: Europe’s Growing Muslim Population — https://www.pewresearch.org/religion/2017/11/29/europes-growing-muslim-population/
-- [3] European Union Agency for Fundamental Rights (FRA): Antisemitism: Overview of data available in the European Union — https://fra.europa.eu/en/publication/2023/antisemitism-overview-2012-2022
-- [4] BBC News: The 'Great Replacement' theory explained — https://www.bbc.com/news/world-61474450
-- [5] Demagog.cz: Analýza výroků o islámské hrozbě — https://demagog.cz/stranky/o-projektu
+- [1] **Pew Research Center:** *Europe's Growing Muslim Population* (2017) — https://www.pewresearch.org/religion/2017/11/29/europes-growing-muslim-population/
+- [2]**Pew Research Center:** *Europe's Muslim population will continue to grow – but how much depends on migration* (2017) — https://www.pewresearch.org/short-reads/2017/12/04/europes-muslim-population-will-continue-to-grow-but-how-much-depends-on-migration/
+- [3] **Europol:** *European Union Terrorism Situation and Trend Report 2026 (EU TE-SAT)* (2026) — https://www.europol.europa.eu/publication-events/main-reports/european-union-terrorism-situation-and-trend-report-2026-eu-te-sat
+- [4] **Europol:** *EU TE-SAT 2025 – Executive Summary* (2025) — https://www.europol.europa.eu/cms/sites/default/files/documents/TE-SAT%202025%20-%20Summary%20-%20EN.pdf
+- [5] **European Union Agency for Fundamental Rights (FRA):** *Jewish People's Experiences and Perceptions of Antisemitism* (2024) — https://fra.europa.eu/en/publication/2024/experiences-and-perceptions-antisemitism-third-survey
+- [6] **European Union Agency for Fundamental Rights (FRA):** *Monitoring and recording antisemitism in the EU* (2026) — https://fra.europa.eu/en/publication/2026/antisemitism-overview
