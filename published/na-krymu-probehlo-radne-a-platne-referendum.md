@@ -16,32 +16,30 @@ last_updated: "2026-05-14"
 review_state: "draft"
 ---
 ## Shrnutí
-Narativ tvrdí, že referendum o připojení Krymu k Rusku v březnu 2014 bylo legitimním, demokratickým a svobodným projevem vůle místního obyvatelstva. Podle tohoto tvrzení proběhlo hlasování v souladu s mezinárodním právem a právem na sebeurčení, přičemž přítomnost ruských vojsk byla pouze zajištěním bezpečnosti před údajnými hrozbami z Kyjeva.
+Referendum o statusu Krymu ze 16. března 2014 bývá v ruském informačním prostoru a v části českých i slovenských alternativních médií prezentováno jako řádný, legitimní a demokratický projev vůle místního obyvatelstva, který měl proběhnout v souladu s mezinárodním právem a právem na sebeurčení. Zastánci tohoto pohledu zdůrazňují vysokou deklarovanou podporu pro připojení poloostrova k Rusku a přítomnost ruských ozbrojených sil interpretují pouze jako nutnou ochranu před údajnými hrozbami z Kyjeva.
 
-Tvrzení vychází z potřeby legitimizovat anexi cizího území a vytvořit zdání právní kontinuity. Působí přesvědčivě na ty, kteří upřednostňují etnický princip sebeurčení nad územní celistvostí státu, a využívá vizuální prvky volebního procesu k zakrytí faktu, že probíhal pod vojenským nátlakem a v rozporu s ústavním pořádkem Ukrajiny.
+Takové rámování slouží k ospravedlnění anexe cizího území a opírá se o zdání standardního volebního procesu. Na část publika působí přesvědčivě díky zjednodušenému odkazu na vysoký počet hlasů pro připojení k Rusku, aniž by bralo v úvahu právní rámec hlasování, časový nátlak, znění otázek či fakt, že celá akce probíhala pod vojenským dohledem cizí mocnosti.
 
 ## Ověření
-Mezinárodní společenství i právní experti toto tvrzení odmítají jako nepravdivé. Podle Ústavy Ukrajiny (čl. 73) mohou být záležitosti týkající se změn území Ukrajiny řešeny výhradně prostřednictvím celoukrajinského referenda, nikoliv hlasováním v jedné oblasti [1]. Benátská komise Rady Evropy ve svém posudku konstatovala, že referendum bylo v rozporu s ukrajinskou ústavou i evropskými demokratickými standardy [1].
+Z hlediska ukrajinského ústavního práva i mezinárodních standardů bylo krymské referendum nelegální a neplatné. Článek 73 Ústavy Ukrajiny výslovně stanoví, že o jakýchkoliv změnách území Ukrajiny se rozhoduje výhradně prostřednictvím **celoukrajinského referenda**. Krymský parlament, který hlasování vyhlásil, k takovému kroku neměl zákonné oprávnění. Benátská komise Rady Evropy (nezávislý poradní orgán expertů na ústavní právo) ve svém posudku z března 2014 potvrdila, že referendum bylo protiústavní a nesplňovalo evropské demokratické standardy.
 
-Hlasování proběhlo v podmínkách vojenské okupace. Budovy krymského parlamentu a vlády byly 27. února 2014 obsazeny ruskými speciálními jednotkami, které následně vynutily jmenování nové proruské administrativy pod vedením Sergeje Aksjonova [4]. Samotné referendum bylo zorganizováno během pouhých dvou týdnů, což znemožnilo jakoukoli veřejnou debatu nebo kampaň pro zastánce zachování územní celistvosti Ukrajiny.
+Komise poukázala také na zásadní procedurální nedostatky:
+- **Nemožnost veřejné debaty:** Mezi vyhlášením referenda a jeho konáním uplynulo pouhých 10 dní, což znemožnilo rovnou a informovanou kampaň i neutrální zpravodajství.
+- **Chybějící možnost zachovat stávající stav:** Hlasovací lístek neumožňoval voličům hlasovat přímo pro zachování současného stavu v rámci Ukrajiny; nabízel pouze připojení k Rusku, nebo nejednoznačný návrat k ústavě z roku 1992.
+- **Vojenská přítomnost a pochybnosti o účasti:** Hlasování probíhalo v atmosféře strachu za přítomnosti neoznačených ruských vojáků a polovojenských jednotek, což Rusko zpočátku popíralo a prezident Vladimir Putin to přiznal až později. Nebyli přítomni oficiální mezinárodní pozorovatelé, ale pouze jednotlivci pozvaní z vlastní iniciativy. Výbor Parlamentního shromáždění Rady Evropy (PACE) navíc zpochybnil oficiální výsledky (96,8 % pro připojení při účasti přes 82 %), neboť krymští Tataři a etničtí Ukrajinci (tvořící zhruba 36 % obyvatel) hlasování bojkotovali.
 
-Na hlasovacích lístcích navíc chyběla možnost zachování tehdejšího stavu v rámci Ukrajiny; voliči si mohli vybrat pouze mezi připojením k Rusku nebo návratem k ústavě z roku 1992, která Krymu dávala faktickou nezávislost [4]. Valné shromáždění OSN přijalo rezoluci 68/262, která referendum označila za neplatné a vyzvala státy, aby neuznávaly žádné změny statusu Krymu [2]. Přestože v oblasti existoval reálný proruský sentiment, způsob provedení a vojenský nátlak zbavily proces jakékoli demokratické legitimity [3].
+Většina mezinárodního společenství výsledek odmítla. Poté, co Rusko v Radě bezpečnosti OSN vetovalo návrh rezoluce odsuzující referendum (13 členů pro, Čína se zdržela), přijalo **Valné shromáždění OSN** dne 27. března 2014 rezoluci č. **68/262** o územní celistvosti Ukrajiny. Pro rezoluci hlasovalo 100 států, 11 bylo proti (včetně Ruska, Běloruska, KLDR či Sýrie) a 58 se zdrželo. Rezoluce označila referendum za neplatné a vyzvala státy, aby neuznávaly žádné změny statusu Krymu a Sevastopolu.
 
 ## Šíření v ČR/SR
-- Bez politické korektnosti — článek — reportáž z Krymu obhajující legitimitu referenda a kritizující západní „rusofobii“ — http://www.bezpolitickekorektnosti.cz/?p=94447
-- Sputnik Česká republika — článek — opakované tvrzení o „demokratickém návratu domů“ a legálnosti procesu — https://cz.sputniknews.com/svet/2021031613331542-krymske-referendum-v-datech-a-faktech/
-- Aeronet.news — článek — interpretace referenda jako legálního aktu sebeurčení v reakci na „fašistický puč“ v Kyjevě — http://aeronet.cz/news/referendum-na-krymu-vysledky/
-- Parlamentní listy — komentář — publikování názorů politiků a aktivistů, kteří referendum označují za projev přímé demokracie — https://www.parlamentnilisty.cz/arena/monitor/Krym-si-vybral-Rusko-311542
+- **Demagog.cz (fact-check):** *Ivan David (SPD) „Tam (na Krymu) proběhlo lidové hlasování s naprosto jasnými výsledky“* (2021) — https://demagog.cz/vyrok/20672
+- **Demagog.cz (fact-check):** *Jak je to s Krymem… ve skutečnosti* (2024) — https://demagog.cz/diskuze/jak-je-to-s-krymem-ve-skutecnosti
+- **Manipulátoři.cz (fact-check):** *Martin Koller lže. Válka začala ruským obsazením Krymu* (2025) — https://manipulatori.cz/martin-koller-lze-valka-zacala-ruskym-obsazenim-krymu/
+- **Demagog.cz — fact-check** — anexe Krymu byla porušením mezinárodního práva — [demagog.cz](https://demagog.cz/diskuze/anexe-krymu-byla-porusenim-mezinarodniho-prava-tvrdil-petr-pavel-strih-videa-jeho-slova-prekrucuje)
 
-## Debunking v ČR/SR
-- Manipulátoři.cz — fact-check — jak to skutečně bylo s referendem na Krymu, Rajchl lže — [manipulatori.cz](https://manipulatori.cz/jak-to-skutecne-bylo-s-referendem-na-krymu-rajchl-lze/)
-- Demagog.cz — fact-check — anexe Krymu byla porušením mezinárodního práva — [demagog.cz](https://demagog.cz/diskuze/anexe-krymu-byla-porusenim-mezinarodniho-prava-tvrdil-petr-pavel-strih-videa-jeho-slova-prekrucuje)
 
 ## Zdroje
-- [1] Venice Commission - Opinion on the Constitutional Situation in Ukraine — https://www.venice.coe.int/webforms/documents/?pdf=CDL-AD(2014)002-e
-- [2] UN General Assembly Resolution 68/262 - Territorial integrity of Ukraine — https://undocs.org/A/RES/68/262
-- [3] EUvsDisinfo - Narrative: Crimea's separation from Ukraine was legal — https://euvsdisinfo.eu/report/crimeas-separation-from-ukraine-was-legal-and-the-referendum-was-democratic
-- [4] BBC - Crimea referendum: Voters 'back Russia union' — https://www.bbc.com/news/world-europe-26606097
-
-## Domácí zdroje
-Server [Bez politické korektnosti](/bez-politicke-korektnosti): [Ako som na Kryme hľadal partizánov, alebo ako vyvolala rusofóbia prvú svetovú vojnu](http://www.bezpolitickekorektnosti.cz/?p=94447)
+- [1] **Demagog.cz:** *Jak je to s Krymem… ve skutečnosti* (2024) — https://demagog.cz/diskuze/jak-je-to-s-krymem-ve-skutecnosti
+- [2]**Demagog.cz:** *Ivan David (SPD): „Tam proběhlo lidové hlasování s naprosto jasnými výsledky“* (2021) — https://demagog.cz/vyrok/20672
+- [3]**Manipulátoři.cz:** *Martin Koller lže. Válka začala ruským obsazením Krymu* (2025) — https://manipulatori.cz/martin-koller-lze-valka-zacala-ruskym-obsazenim-krymu/
+- [4]**Kharkiv Human Rights Protection Group (KHPG):** *Venice Commission gives damning verdict on Crimean referendum* (2014) — https://khpg.org/en/1395450934
+- [5]**Diplomacy and Law:** *The Crimea Annexation: Why Most of the World Still Rejects It* (2026) — https://www.diplomacyandlaw.com/post/crimea-annexation
