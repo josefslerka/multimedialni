@@ -16,24 +16,22 @@ last_updated: "2026-05-15"
 review_state: "draft"
 ---
 ## Shrnutí
-Tento narativ tvrdí, že egyptský občan Mustafa Fathí Aldavíní plánoval v Brně spáchat rozsáhlý teroristický útok pomocí výbušného pásu nebo střelných zbraní. Tvrzení se objevilo v souvislosti s jeho soudním procesem v roce 2019 a bylo prezentováno jako důkaz bezprostředního ohrožení České republiky islámským terorismem a jako potvrzení rizik spojených s migrací.
+Egyptský občan Mustafa Fathí Ibrahím Aldavíní, který v minulosti vystupoval jako fakír v televizní soutěži *Česko Slovensko má talent*, bývá v části českého online prostoru zmiňován jako důkaz, že v Brně hrozil rozsáhlý islámský teroristický útok pomocí výbušného pásu. Zprávy o jeho pokusu opatřit si výbušninu a zbraně z roku 2018 byly prezentovány jako příklad bezpečnostních rizik spojených s migrací a náboženským extremismem.
 
-Tvrzení vychází z rámování kriminálního činu motivovaného osobní mstou a žárlivostí jako aktu náboženského extremismu. Působí přesvědčivě díky využití reálných prvků případu – konkrétně snahy pachatele získat výbušný pás ze Sýrie – které jsou však vytrženy z kontextu osobního sporu a prezentovány jako plán na útok proti široké veřejnosti.
+Podobné interpretace však vytrhávají reálný prvek případu – snahu obžalovaného sehnat zbraň či výbušný pás – z jeho skutečného kontextu. Nejednalo se o přípravu útoku proti veřejnosti ani o teroristickou činnost, nýbrž o kriminální čin motivovaný osobní žárlivostí a pomstou po rozchodu.
 
 ## Ověření
-Případ Mustafy Fathího Aldavíního byl orgány činnými v trestním řízení i soudem klasifikován jako příprava vraždy motivovaná osobní žárlivostí, nikoliv jako terorismus [1], [2]. Aldavíní plánoval zavraždit svou bývalou přítelkyni a jejího nového partnera poté, co se s ním rozešla. K tomuto účelu se snažil prostřednictvím komunikační aplikace WhatsApp zajistit u svého známého v Sýrii výbušný pás nebo pistoli s tlumičem [3].
+Případ Mustafy Fathího Aldavíního byl orgány činnými v trestním řízení i soudem klasifikován jako příprava vraždy motivovaná osobní žárlivostí, nikoliv jako terorismus. Aldavíní plánoval zavraždit svou bývalou přítelkyni a jejího nového partnera poté, co se s ním rozešla. K tomuto účelu se snažil prostřednictvím komunikační aplikace WhatsApp zajistit u svého známého v Sýrii výbušný pás nebo pistoli s tlumičem.
 
-Soudce Krajského soudu v Brně Petr Jirsa při vynesení rozsudku výslovně uvedl, že nešlo o teroristický útok, ale o „vztahovou záležitost“ a snahu o pomstu konkrétním osobám [2], [4]. Obžalovaný chtěl výbušný pás použít k zastrašení oběti, aby se přiznala k nevěře, a následně ji usmrtit. Žádné důkazy nenaznačovaly plánování útoku na veřejných místech nebo proti nezúčastněným osobám. Aldavíní byl odsouzen k devíti letům vězení za přípravu vraždy a následnému vyhoštění z ČR na neurčito [3]. Bezpečnostní informační služba (BIS) ani Policie ČR případ nespojovaly s aktivitami teroristických buněk na území státu.
+Soudce Krajského soudu v Brně Petr Jirsa při vynesení rozsudku výslovně uvedl, že nešlo o teroristický útok, ale o „vztahovou záležitost“ a snahu o pomstu konkrétním osobám. Obžalovaný chtěl výbušný pás použít k zastrašení oběti, aby se přiznala k nevěře, a následně ji usmrtit. Žádné důkazy nenaznačovaly plánování útoku na veřejných místech nebo proti nezúčastněným osobám. Aldavíní byl odsouzen k devíti letům vězení za přípravu vraždy a následnému vyhoštění z ČR na neurčito. Bezpečnostní informační služba (BIS) ani Policie ČR případ nespojovaly s aktivitami teroristických buněk na území státu.
 
 ## Šíření v ČR/SR
-- Aeronet — článek — Interpretace případu jako utajovaného pokusu o džihádistický teroristický útok, který se úřady snaží bagatelizovat jako běžnou kriminalitu — https://aeronet.cz/news/egyptsky-migrant-v-brne-planoval-odpaleni-vybusneho-pasu-v-centru-mesta-podle-policie-slo-ale-jen-o-vztahovou-zalezitost/
-- Parlamentní listy — článek — Publikace textů kladoucích důraz na původ pachatele a zpochybňujících oficiální verzi o osobní motivaci činu — https://www.parlamentnilisty.cz/arena/monitor/Egyptan-v-Brne-shanel-vybusny-pas-Chtel-vrazdit-571435
+- **Blesk.cz:** *Fakír a hvězda televizního Talentu Mustafa (33) chtěl dvakrát vraždit: Odpyká si 6 let* (2019) — https://www.blesk.cz/clanek/regiony-brno/622679/fakir-a-hvezda-televizniho-talentu-mustafa-33-chtel-dvakrat-vrazdit-odpyka-si-6-let.html
+- **Blesk.cz:** *Fakír z Egypta, který ohromil Bílou, dostal definitivně 6 let: Expřítelkyni chtěl odpálit!* (2020) — https://www.blesk.cz/clanek/regiony-brno-brno-krimi/654652/fakir-z-egypta-ktery-ohromil-bilou-dostal-definitivne-6-let-expritelkyni-chtel-odpalit.html
 
-## Debunking v ČR/SR
-- Manipulátoři.cz — fact-check — dva hoaxy ze stránek Stop-multikulti.cz — [manipulatori.cz](https://manipulatori.cz/dva-hoaxy-se-serveru-stop-multikulti-cz/)
 
 ## Zdroje
 - [1] iDNES.cz — https://www.idnes.cz/brno/zpravy/soud-pokus-o-vrazdu-vybusny-pas-egyptan.A190222_113840_brno-zpravy_krut
-- [2] Deník.cz — https://www.denik.cz/z_domova/egyptan-chtel-v-brne-vrazdit-vybusnym-pasem-dostal-devet-let-20190415.html
-- [3] Novinky.cz — https://www.novinky.cz/clanek/krimi-egyptan-chtel-v-brne-vrazdit-vybusnym-pasem-dostal-devet-let-40279641
-- [4] Česká televize — https://ct24.ceskatelevize.cz/clanek/regiony/egyptan-chtel-v-brne-vrazdit-vybusnym-pasem-dostal-devet-let-vezeni-10141
+- [2] **Brněnská Drbna:** *Egypťan se chystal v Brně zavraždit bývalou přítelkyni a jejího partnera. Sháněl i pás s výbušninami* (2019) — https://brnenska.drbna.cz/krimi/13345-egyptan-se-chystal-v-brne-zavrazdit-byvalou-pritelkyni-a-jejiho-partnera-shanel-i-pas-s-vybusninami.html
+- [3]**Blesk.cz:** *Fakír a hvězda televizního Talentu Mustafa (33) chtěl dvakrát vraždit: Odpyká si 6 let* (2019) — https://www.blesk.cz/clanek/regiony-brno/622679/fakir-a-hvezda-televizniho-talentu-mustafa-33-chtel-dvakrat-vrazdit-odpyka-si-6-let.html
+- [4]**Blesk.cz:** *Fakír z Egypta, který ohromil Bílou, dostal definitivně 6 let* (2020) — https://www.blesk.cz/clanek/regiony-brno-brno-krimi/654652/fakir-z-egypta-ktery-ohromil-bilou-dostal-definitivne-6-let-expritelkyni-chtel-odpalit.html
