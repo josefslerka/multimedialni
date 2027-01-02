@@ -17,39 +17,25 @@ last_updated: "2026-05-14"
 review_state: "draft"
 ---
 ## Shrnutí
-Tento narativ tvrdí, že americký program Apollo a šest přistání člověka na Měsíci v letech 1969 až 1972 byly podvodem zinscenovaným americkou vládou a agenturou NASA. Podle této teorie byly veškeré obrazové a filmové materiály pořízeny v pozemských filmových studiích (často je zmiňována spolupráce režiséra Stanleyho Kubricka), aby Spojené státy demonstrovaly technologickou převahu nad Sovětským svazem v probíhající studené válce.
+Americký program Apollo a šest přistání člověka na Měsíci v letech 1969 až 1972 bývají po desetiletí zpochybňovány tvrzeními, že šlo o podvod zinscenovaný americkou vládou a agenturou NASA. Podle těchto představ vznikly veškeré fotografie a filmové záznamy v pozemských studiích (často je v této souvislosti zmiňován režisér Stanley Kubrick), aby Spojené státy během studené války prokázaly technologickou převahu nad Sovětským svazem.
 
-Teorie vychází z logiky zpochybňování oficiálních autorit a vědeckých institucí. Působí přesvědčivě především díky selektivnímu výběru vizuálních detailů z fotografií a videí, které laické veřejnosti připadají intuitivně nesprávné (např. chybějící hvězdy, „vlající“ vlajka nebo neparalelní stíny). Narativ využívá technickou složitost vesmírných letů k tvrzení, že v dané době bylo technicky nemožné takovou misi uskutečnit, a proto musela být zfalšována.
+Pochybnosti čerpají z nedůvěry vůči oficiálním institucím a ze selektivního výkladu vizuálních detailů na dobových záběrech, které mohou laickému divákovi připadat intuitivně podezřelé – například chybějící hvězdy na obloze, zdánlivě vlající vlajka nebo neparalelní stíny. Technická náročnost letu na Měsíc v 60. letech pak slouží jako argument, že mise nemohla být tehdejšími prostředky uskutečněna.
 
 ## Ověření
-Teorie o zfalšovaném přistání na Měsíci byla opakovaně a komplexně vyvrácena vědeckou komunitou, nezávislými pozorovateli i daty z pozdějších vesmírných misí. Mezi klíčové důkazy patří 382 kilogramů měsíčních hornin, které vykazují unikátní chemické a fyzikální vlastnosti (např. mikrometeoroidní krátery), jež nelze v pozemských podmínkách napodobit [1]. Existenci přistávacích modulů a stop astronautů na povrchu Měsíce potvrdily v posledních letech snímky s vysokým rozlišením z družice Lunar Reconnaissance Orbiter (LRO) a sond jiných států, včetně Indie a Číny [2].
+Přistání člověka na Měsíci dokládá řada nezávislých důkazů, dat i pozdějších kosmických misí:
 
-Běžné argumenty o vizuálních anomáliích vycházejí z nepochopení fyziky v prostředí bez atmosféry. „Vlání“ vlajky bylo způsobeno setrvačností látky po manipulaci astronauty a vibracemi vodorovné tyče, která měla vlajku držet napnutou [3]. Hvězdy na fotografiích nejsou vidět kvůli krátké expozici nastavené na jasně osvětlený povrch Měsíce a skafandry. Neparalelní stíny jsou důsledkem nerovného terénu a použití širokoúhlých objektivů, nikoliv více světelných zdrojů ve studiu [4]. Průlet Van Allenovými radiačními pásy byl pro astronauty bezpečný díky vysoké rychlosti lodi a stínění hliníkovým pláštěm, což omezilo dávku záření na úroveň srovnatelnou s rentgenovým vyšetřením [5]. Do projektu Apollo bylo zapojeno přes 400 000 lidí a tisíce soukromých firem; udržení tak rozsáhlého podvodu v tajnosti po dobu více než 50 let je prakticky nemožné.
+- **Snímky z oběžné dráhy a nezávislé země:** Americká sonda *Lunar Reconnaissance Orbiter* (LRO) vyfotografovala od roku 2009 s vysokým rozlišením všechna místa přistání misí Apollo, včetně zbytků lunárních modulů a stop astronautů. Později stejná místa potvrdily i sondy dalších států – například indická sonda *Čandraján-2* (2021) a čínská sonda *Čchang-e 2* (2012).
+- **Laserové odražeče a měsíční horniny:** Astronauti zanechali na povrchu Měsíce laserové odražeče (retroreflektory), od nichž vědci od roku 1969 dodnes odrážejí laserové paprsky a přesně měří vzdálenost Země od Měsíce. Přivezené vzorky měsíčních hornin obsahují stopy dlouhodobého vystavení slunečnímu větru a dopadů mikrometeoritů, což v pozemských podmínkách nelze věrohodně napodobit; vzorky byly navíc sdíleny s vědci po celém světě.
+- **Vizuální „anomálie“ na fotografiích:** Chybějící hvězdy jsou důsledkem krátkého expozičního času nastaveného na jasně osvětlený měsíční povrch a skafandry – stejně jako na Zemi nelze ve dne pouhým okem či běžným fotoaparátem zachytit hvězdy. Zdanlivě neparalelní stíny vznikají perspektivou na nerovném terénu.
+- **Van Allenovy radiační pásy:** Trajektorie letu lodí Apollo byla navržena tak, aby posádka proletěla řidšími oblastmi pásů co nejrychleji a s minimální radiační zátěží, přičemž většinu záření odstínil samotný plášť lodi.
+- **Kontrola ze strany Sovětského svazu:** Sovětský svaz měl během studené války vlastní sledovací síť pro hluboký vesmír a mise Apollo bedlivě monitoroval. Pokud by Spojené státy přistání zfalšovaly, šlo by o mimořádnou propagandistickou příležitost, kterou by Moskva bez váhání využila. Naopak třetí vydání *Velké sovětské encyklopedie* z let 1970–1979 uvádí přistání Apolla 11 jako skutečný historický milník kosmického věku.
 
 ## Šíření v ČR/SR
-- Časopis Šifra — článek — text rozebírá argumenty Billa Kaysinga a rámcuje přistání na Měsíci jako událost plnou nezodpovězených otázek a možných manipulací — [www.casopis-sifra.cz](https://www.casopis-sifra.cz/muz-ktery-nevidel-hvezdy-jak-to-bylo-s-pristanim-na-mesici/)
-- Protiproud — článek — text u příležitosti výročí letu Apollo 13 uvádí seznam 15 důvodů, proč je přistání považováno za podvod, včetně argumentů o radiaci a chybějících hvězdách — [www.protiproud.cz](http://www.protiproud.cz/politika/1618-vyroci-letu-apollo-13-znovu-otevira-nezodpovezene-otazky-velky-skok-pro-lidstvo-nebo-jen-spatne-zrezirovany-podvod-patnact-duvodu-proc-clovek-na-mesic-zatim-nikdy-nevstoupil.htm)
-- Česko aktuálně — článek — kategorické tvrzení, že NASA na Měsíci nikdy nepřistála, postavené na zpochybňování technických schopností USA v 60. letech — [ceskoaktualne.cz](https://ceskoaktualne.cz/2019/01/konspiracni-teorie/nasa-mesici-nikdy-nepristala/)
-- Svobodné noviny — článek — interpretace výroků ruského kosmonauta Leonova, které mají údajně potvrzovat, že část záběrů byla dotočena ve studiu, což je prezentováno jako důkaz celkového podvodu — [svobodnenoviny.eu](http://svobodnenoviny.eu/rusky-kosmonaut-leonov-potvrdil-ze-americky-let-na-mesic-byl-dotocen-ve-studiu/)
-
-## Debunking v ČR/SR
-- iROZHLAS — podcast — 50 let od přistání na Měsíci, konspirační teorie vyvráceny — [irozhlas.cz](https://www.irozhlas.cz/veda-technologie/vesmir/podcast-vinohradska-12-vesmir-apollo-11-mesic-neil-armstrong-milan-halousek_1907190600_miz)
-- Manipulátoři.cz — fact-check — klasické chyby NASA jsou hoax — [manipulatori.cz](https://manipulatori.cz/hoax-klasicke-chyby-nasa-tady-mame-dalsi-dukaz/)
-- Česká televize — vzdělávací pořad — Apollo 11: konspirační teorie — [edu.ceskatelevize.cz](https://edu.ceskatelevize.cz/video/7902-apollo-11-konspiracni-teorie)
+- - **ČT24 (Česká televize):** *Konspirace o nafilmovaném přistání na Měsíci se šířila i bez internetu* (2019) — https://ct24.ceskatelevize.cz/clanek/veda/konspirace-o-nafilmovanem-pristani-na-mesici-se-sirila-i-bez-internetu-v-dobe-knih-ji-verilo-vic-lid-62539
 
 ## Zdroje
-- [1] NASA: Lunar Rocks and Soils — https://curator.jsc.nasa.gov/lunar/index.cfm
-- [2] NASA: LRO Sees Apollo Landing Sites — https://www.nasa.gov/mission_pages/LRO/news/apollo-sites.html
-- [3] Royal Museums Greenwich: Was the Moon landing faked? — https://www.rmg.co.uk/stories/topics/moon-landing-conspiracy-theories-debunked
-- [4] Britannica: Moon Hoax — https://www.britannica.com/story/why-do-some-people-believe-the-moon-landings-were-faked
-- [5] NASA: The Van Allen Belts and Apollo — https://lsda.jsc.nasa.gov/Bookshelf_Files/Apollo_Medical_Operations_Report.pdf
-- [6] Snopes: Moon Landing Hoax Theories — https://www.snopes.com/fact-check/moon-landing-faked/
-
-## Domácí zdroje
-Server [Časopis Šifra](/casopis-sifra): [Muž, který neviděl hvězdy. Jak to bylo s přistáním na Měsíci?](https://www.casopis-sifra.cz/muz-ktery-nevidel-hvezdy-jak-to-bylo-s-pristanim-na-mesici/)
-
-Server [Protiproud](/protiproud): [Výročí letu Apollo 13 znovu otevírá nezodpovězené otázky: Velký skok pro lidstvo, nebo jen špatně zrežírovaný podvod? Patnáct důvodů proč člověk na Měsíc zatím nikdy nevstoupil](http://www.protiproud.cz/politika/1618-vyroci-letu-apollo-13-znovu-otevira-nezodpovezene-otazky-velky-skok-pro-lidstvo-nebo-jen-spatne-zrezirovany-podvod-patnact-duvodu-proc-clovek-na-mesic-zatim-nikdy-nevstoupil.htm)
-
-Server [Česko aktuálně](/cesko-aktualne): [NASA na Měsíci nikdy nepřistála!](https://ceskoaktualne.cz/2019/01/konspiracni-teorie/nasa-mesici-nikdy-nepristala/)
-
-Server [Svobodné noviny](/svobodne-noviny): [Ruský kosmonaut Leonov potvrdil, že americký let na Měsíc byl dotočen ve studiu](http://svobodnenoviny.eu/rusky-kosmonaut-leonov-potvrdil-ze-americky-let-na-mesic-byl-dotocen-ve-studiu/)
+- [1] **Royal Museums Greenwich:** *Moon landing conspiracy theories, debunked* — https://www.rmg.co.uk/stories/space-astronomy/moon-landing-conspiracy-theories-debunked
+- [2] **Britannica:** *Was the Moon Landing Fake? | Debunked Theories, Proof We Went* (2026) — https://www.britannica.com/topic/Was-the-Moon-Landing-Fake
+- [3] **NASA Science:** *What are the Van Allen Belts and why do they matter?* — https://science.nasa.gov/biological-physical/stories/van-allen-belts/
+- [4] **Popular Science:** *Apollo Rocketed Through the Van Allen Belts* (2014) — https://www.popsci.com/blog-network/vintage-space/apollo-rocketed-through-van-allen-belts/
+- [5] **ČT24 (Česká televize):** *Konspirace o nafilmovaném přistání na Měsíci se šířila i bez internetu* (2019) — https://ct24.ceskatelevize.cz/clanek/veda/konspirace-o-nafilmovanem-pristani-na-mesici-se-sirila-i-bez-internetu-v-dobe-knih-ji-verilo-vic-lid-62539
