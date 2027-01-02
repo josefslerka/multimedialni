@@ -17,14 +17,16 @@ last_updated: "2026-05-14"
 review_state: "draft"
 ---
 ## Shrnutí
-Tento narativ tvrdí, že celosvětové rozšíření internetu a elektronických zařízení není výsledkem technologického pokroku, ale záměrným plánem „stínové vlády“ či Nového světového řádu (NWO). Cílem má být totální monitoring každého jednotlivce, sběr osobních dat a následné využití těchto informací k nastolení globální diktatury, zotročení lidstva nebo jeho postupné fyzické likvidaci (genocidě).
+Celosvětové rozšíření internetu a chytrých zařízení bývá v části online prostoru vykládáno nikoliv jako důsledek technologického pokroku, ale jako záměrný plán tajné „stínové vlády“ či takzvaného Nového světového řádu (NWO). Podle těchto představ má masový sběr dat a sledování každého jednotlivce sloužit k nastolení globální diktatury, totální kontrole lidstva nebo dokonce k jeho postupné fyzické likvidaci.
 
-Teorie vychází z hluboké nedůvěry k nadnárodním korporacím a vládním institucím. Působí přesvědčivě především proto, že parazituje na reálných problémech, jako je ztráta soukromí v digitálním věku, úniky dat nebo existence masivních sledovacích programů tajných služeb. Tyto reálné fenomény však interpretuje jako součást koordinovaného apokalyptického spiknutí.
+Podobné úvahy čerpají z hluboké nedůvěry vůči vládním institucím i nadnárodním korporacím. Na část publika působí přesvědčivě především proto, že navazují na skutečné a dobře zdokumentované problémy digitální éry – jako je ztráta soukromí, rozsáhlý sběr uživatelských dat nebo existence státních sledovacích programů – a propojují je do obrazu jediného centrálně řízeného spiknutí.
 
 ## Ověření
-Tvrzení o existenci centrálně řízeného plánu Nového světového řádu na vyhlazení lidstva skrze internet je nepravdivé a postrádá jakékoli důkazy. Neexistuje žádná jednotná globální entita, která by skrze internet koordinovala genocidu [1]. Související tvrzení o koncentračních táborech agentury FEMA, která mají sloužit k internaci nepohodlných občanů sledovaných skrze internet, byla opakovaně vyvrácena jako mýtus; zařízení FEMA slouží k logistické podpoře při přírodních katastrofách [2].
+Představa o existenci jednotné globální entity, která by prostřednictvím internetu koordinovala zotročení nebo vyhlazení lidstva, není podložena žádnými důkazy. Teorie o Novém světovém řádu patří mezi klasické zastřešující konspirační rámce, které vznikly propojením různých historických obav a politických mýtů. Rovněž související tvrzení o údajných koncentračních táborech americké federální agentury pro krizové řízení (FEMA), do nichž měli být nepohodlní občané internováni na základě sledování přes internet, postrádají reálný základ – zařízení agentury slouží ke zvládání přírodních katastrof a krizových situací.
 
-Zavádějící je interpretace masového sběru dat. Je pravdou, že technologické společnosti (např. Meta, Google) sbírají obrovské množství dat pro cílenou reklamu a že tajné služby (např. NSA) provozují sledovací programy, což potvrdila odhalení Edwarda Snowdena v roce 2013 [3]. Reálným základem narativu je tedy existence digitální stopy a státního dohledu. Konspirační teorie však tyto skutečnosti překrucuje tím, že jim připisuje jednotný, zlovolný a eschatologický cíl (zotročení/vyhlazení), zatímco v realitě jde o roztříštěné komerční a bezpečnostní zájmy různých aktérů, které jsou často v konfliktu.
+Reálným jádrem, o které se podobná tvrzení opírají, je skutečnost, že digitální sledování a masový sběr dat skutečně existují. V roce 2013 odhalil bývalý spolupracovník americké Národní bezpečnostní agentury (NSA) Edward Snowden rozsáhlé vládní programy zaměřené na hromadný sběr telefonních, internetových a lokačních metadat. Současně je veřejně známo, že velké technologické společnosti shromažďují obrovské množství uživatelských údajů především pro komerční účely, například cílenou reklamu.
+
+Zásadní rozdíl oproti představám o globálním spiknutí spočívá v motivaci a roztříštěnosti těchto aktérů. V praxi nejde o jednu koordinovanou tajnou vládu sledující apokalyptický cíl, ale o souběh různých – a často vzájemně protichůdných – komerčních, bezpečnostních a státních zájmů, proti nimž se navíc vede otevřená veřejná i právní debata.
 
 ## Šíření v ČR/SR
 - Aeronet.news — článek — interpretace digitální identity a internetu věcí jako nástrojů pro vybudování „digitálního koncentračního tábora“ pod správou globálních elit — https://aeronet.news/
@@ -32,12 +34,8 @@ Zavádějící je interpretace masového sběru dat. Je pravdou, že technologic
 - Slobodný vysielač — rozhlasová relace — diskuse o sledování občanů skrze chytrá zařízení jako součásti agendy Velkého resetu a Nového světového řádu — https://slobodnyvysielac.sk/
 - Badatel.net — článek — propojování technologií 5G a internetového sledování s plány na depopulaci planety — https://www.badatel.net/
 
-## Debunking v ČR/SR
-- Manipulátoři.cz — analýza — konspirační teorie: věřit všemu je jako nevěřit ničemu — [manipulatori.cz](https://manipulatori.cz/konspiracni-teorie-aneb-verit-vsemu-je-jako-neverit-nicemu/)
 
 ## Zdroje
-- [1] Britannica: New World Order — https://www.britannica.com/topic/New-World-Order-conspiracy-theory
-- [2] Reuters: Fact Check - FEMA does not have 'concentration camps' — https://www.reuters.com/article/factcheck-fema-concentration-camps-idUSL1N2P91S6/
-- [3] BBC: Edward Snowden: Leaks that exposed US surveillance — https://www.bbc.com/news/world-us-canada-23123964
-- [4] Snopes: FEMA Concentration Camps — https://www.snopes.com/fact-check/fema-concentration-camps/
-- [5] Demagog.cz: Manipulace o digitální totalitě — https://demagog.cz/stranky/clanky
+- [1] **Britannica:** *Conspiracy theory | Definition, Examples, & Facts* (2026) — https://www.britannica.com/topic/conspiracy-theory
+- [2] **FactCheck.org:** *FEMA Archives* — https://www.factcheck.org/issue/fema/
+- [3] **Constitutional Rights Foundation (Teach Democracy):** *Edward Snowden, the NSA, and Mass Surveillance* (2025) — https://teachdemocracy.org/wp-content/uploads/2025/01/snowden_nsa.pdf
